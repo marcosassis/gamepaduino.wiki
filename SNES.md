@@ -17,6 +17,6 @@
 > 
 > (with 4 controllers (and my initial midi interface draft), we notice some delay. now i don't have the 4 controllers anymore, i have only 2)
 > 
-> first gametest with 2 controllers on ZSNES was perfect. the reading rate of this example must be way faster than original console. i intend to measure these times on future, so i added a humble stopwatch class.
+> first gametest with 2 controllers on ZSNES was perfect. the reading rate of this example must be way faster than original console.
 > 
-> [[2]](https://github.com/marcosassis/gamepaduino/commit/d009ea4a99273aa152f0e2d9bf24637fed567082)
+> [[2]](https://github.com/marcosassis/gamepaduino/commit/f2bbe5b437b3df76705ce150e26be7890e32e00f)
