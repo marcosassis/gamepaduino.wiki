@@ -1,4 +1,4 @@
-# super nintendo SNES controller interface
+# [super nintendo] SNES controller interface
 
 for arduino
 
