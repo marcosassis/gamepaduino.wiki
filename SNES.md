@@ -1,7 +1,10 @@
 # super nintendo SNES controller interface
 
+for arduino
 
 ## history
+
+change log and commentaries
 
 ### manete de SNES ok
 
