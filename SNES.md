@@ -9,9 +9,9 @@ for arduino compatible boards
 
 download [`gamepad` library for arduino](https://github.com/marcosassis/gamepaduino), unzip, rename folder to gamepad and move to libraries folder on arduino folder. then open examples N64_*. now, read this page, have fun, and _please_ feedback me.
 
-> soon i'll provide here more information about pinout and plugging, as the same for the protocol. but for now you can just google and read the same sources i found, it's _de boa_.
+> soon i'll provide here more information about **pinout** and **plugging**, as the same for the protocol. but for now you can just google and read the same sources i found, it's _de boa_.
 
-here's basically [`"all you have to do"`](https://github.com/marcosassis/gamepaduino/wiki/N64#all-you-have-to-do) (but you _should_ read this entire page)
+then, here's basically [`"all you have to do"`](https://github.com/marcosassis/gamepaduino/wiki/N64#all-you-have-to-do) (but you _should_ read this entire page)
 
 
 
