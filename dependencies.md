@@ -6,10 +6,10 @@ each dependency is described on it's respective module. this pages details licen
 
 download and install:
 
-* [gamepad](https://github.com/marcosassis/gamepaduino)
-* [LinkedList](https://github.com/ivanseidel/LinkedList)
-* [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)
-* open examples
+* [gamepad](https://github.com/marcosassis/gamepaduino) = this library
+* [LinkedList](https://github.com/ivanseidel/LinkedList) -> for `multiplayer` module/functionality trough `gamepad` library
+* [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary) -> an (adaptor)[https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module] for this library is provided, so you can turn your `ATmega32U4` based board (such as pro micro or leonardo) into a USB HID device class gamepad/joystik (that's: plug&play on any computer)
+* _open examples_
 
 
 ## general
@@ -29,7 +29,7 @@ this library, specially the physical interfaces, is also thanks to many referenc
 
 `multiplayer` is turn on by default
 
-to **opt-out** (turn off, don't compile neither include) `multiplayer` functionality you have to define `_GAMEPAD_N64_SINGLEPLAYER` as exampled in `*_gamepad_usb_single.h` files
+to **opt-out** (turn off, don't compile neither include) `multiplayer` functionality _trough_ `gamepad` library you have to define `_GAMEPAD_N64_SINGLEPLAYER` _before_ include `gamepad` files, as exampled in `*_gamepad_usb_single.h` files.
 
 it depends only on this external module:
 
@@ -37,7 +37,7 @@ it depends only on this external module:
 
 ### LinkedList
 
-for `multiplayer` functionality trough `gamepad` library, you have to [download&install](https://github.com/ivanseidel/LinkedList) and agree to **LinkedList**'s license [terms]((https://github.com/ivanseidel/LinkedList/blob/master/LICENSE.txt)), which is **MIT License**:
+for `multiplayer` functionality, you have to [download&install](https://github.com/ivanseidel/LinkedList) and agree to **LinkedList**'s license [terms]((https://github.com/ivanseidel/LinkedList/blob/master/LICENSE.txt)), which is **MIT License**:
 
 > A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
 
