@@ -50,15 +50,18 @@ todo: decide whether tests with 2 SNES controllers (on 1 pro micro) + 2 N64 cont
 
 just set buttons by pressing it
 
+
 ## available pins
 
 any digital pin will work for this SNES gamepad interface
+
 
 ## multiplayer
 
 examples -> gamepad -> SNES_usb_multiplayer
 
-<https://github.com/marcosassis/gamepaduino/wiki/SNES#highly-optimized-snes_multiplayer-class>
+please refer to [highly-optimized-snes_multiplayer-class](https://github.com/marcosassis/gamepaduino/wiki/SNES#highly-optimized-snes_multiplayer-class) for details on my protocol implementation
+
 
 ## history
 
