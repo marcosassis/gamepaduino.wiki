@@ -39,7 +39,7 @@ is
 
 ## tests made
 
-_os meus controles são ~~piratão~~paralelos_
+_os meus controles de SNES são ~~piratão~~paralelos_
 
 todo: report tests made with 4 SNES controllers (analogous to [tests with N64 controllers](https://github.com/marcosassis/gamepaduino/wiki/N64#tests-made), please refer to this link)
 
