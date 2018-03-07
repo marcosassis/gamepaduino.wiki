@@ -69,11 +69,17 @@ instructions and install this library.
 
 ## all you have to do
 
-to play SNES games with a `pro micro` board (or another ATmega32U4 based board, as `arduino leonardo`) on your computer
+to play N64 games with a `pro micro` board (or another `ATmega32U4` based board, as `arduino leonardo`) on your computer
 
 is
 
 * download&install [`gamepad` library for arduino](https://github.com/marcosassis/gamepaduino)
+* `USB HID`: if you're willing to use it as a plug and play USB HID joystick/gamepad
+  * download&install [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary) ([details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module))
+  * open example N64_usb_*player, plug pins and edit sketch accordingly
+* `multiplayer`: if you have more than one controller of any kind (and/or plan to _make_ your own)
+  * download&install [LinkedList](https://github.com/ivanseidel/LinkedList) ([details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality))
+* _google for information about controller pinout and protocol_ (soon here)
 * if you're willing to use it as a plug and play USB HID joystick/gamepad
   * download&install [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)
   * open example SNES_usb_*player, plug pins and edit sketch accordingly
