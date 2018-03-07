@@ -16,6 +16,14 @@ and happily arduino provide us with [PluggableUSB](https://github.com/arduino/ar
 
 this is used by this cute [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary). someday i'll interface directly from PluggableUSB, but now this library already provides an [adaptor class](https://en.wikipedia.org/wiki/Adapter_pattern) for ArduinoJoystickLibrary. so as the [license](https://github.com/MHeironimus/ArduinoJoystickLibrary/blob/master/LICENSE) is the same, and one can easily download this from arduino built in library manager (this is almost [all you have to do](https://github.com/marcosassis/gamepaduino/wiki/N64#all-you-have-to-do)), this file is already included in `gamepad_joystick_adapter.h`
 
+
+### compatible boards
+
+for SNES_gamepad class/interface, theoretically, _any arduino compatible board shold do_. we use only arduino encapsulated simple commands and the protocol is not costly (see [this](https://github.com/marcosassis/gamepaduino/wiki/SNES#highly-optimized-snes_multiplayer-class) for remarks about SNES multiplayer implementation).
+
+for my [ArduinoJoystickLibrary interface](https://github.com/marcosassis/gamepaduino/wiki/N64#use-as-a-joystickgamepad-usb-hid-device-class) see [supported boards](https://github.com/MHeironimus/ArduinoJoystickLibrary/wiki/Supported-Boards) of this library
+
+
 ### all you have to do
 
 to play SNES games with a `pro micro` board (or another ATmega32U4 based board, as `arduino leonardo`) on your computer
