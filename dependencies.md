@@ -43,7 +43,7 @@ to **opt-out** (turn off, don't compile neither include) `multiplayer` functiona
 
 it depends only on this external module:
 
-* LinkedList: you can install via arduino's libraries manager. see details below.
+* **LinkedList**: you can install via arduino's libraries manager. see details below.
 
 
 
@@ -63,7 +63,7 @@ this is **optional**, you don't have to include nor download ArduinoJoystickLibr
 
 `gamepad_joystick` template class is an _adaptor project pattern_ class created to allow use `gamepad` library's structured interface in conjunct with functionality provided by: 
 
-* ArduinoJoystickLibrary: you can install via arduino's libraries manager. see details below.
+* **ArduinoJoystickLibrary**: you can install via arduino's libraries manager. see details below.
 
 
 
