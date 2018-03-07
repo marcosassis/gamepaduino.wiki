@@ -73,7 +73,7 @@ to play SNES games with a `pro micro` board (or another ATmega32U4 based board, 
 
 is
 
-* download&install [gamepad library for arduino](https://github.com/marcosassis/gamepaduino)
+* download&install [`gamepad` library for arduino](https://github.com/marcosassis/gamepaduino)
 * if you're willing to use it as a plug and play USB HID joystick/gamepad
   * download&install [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)
   * open example SNES_usb_*player, plug pins and edit sketch accordingly
