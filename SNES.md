@@ -45,6 +45,8 @@ todo: report tests made with 4 SNES controllers (analogous to [tests with N64 co
 
 todo: decide whether tests with 2 SNES controllers (on 1 pro micro) + 2 N64 controllers (on 1 another pro micro) will be reported here or elsewhere
 
+also refer to history (below)
+
 
 ## setup on emulator(general)
 
