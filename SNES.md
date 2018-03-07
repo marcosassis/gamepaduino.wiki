@@ -80,9 +80,6 @@ is
 * `multiplayer`: if you have more than 1 controller of any kind (and/or plan to _make_ your own)
   * download&install [LinkedList](https://github.com/ivanseidel/LinkedList) ([details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality))
 * _google for information about controller pinout and protocol_ (soon here)
-* if you're willing to use it as a plug and play USB HID joystick/gamepad
-  * download&install [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)
-  * open example SNES_usb_*player, plug pins and edit sketch accordingly
 * available at the moment:
   * pins: any DIO
   * IDs: 1,2,3,4 [^1]
