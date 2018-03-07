@@ -11,6 +11,11 @@ download [`gamepad` library for arduino](https://github.com/marcosassis/gamepadu
 
 > soon i'll provide here more information about pinout and plugging, as the same for the protocol. but for now you can just google and read the same sources i found, it's _de boa_.
 
+here's basically [`"all you have to do"`](https://github.com/marcosassis/gamepaduino/wiki/N64#all-you-have-to-do) (but you _should_ read this entire page)
+
+
+
+
 ### use as a joystick/gamepad USB HID device class
 
 this means that the `pro micro` will be recognized by OS (any) as a device of class HID (Human Interface Device Class), of the USB (and HID) specifications
@@ -25,14 +30,44 @@ commands to your board (you always can control whatever you want with your origi
 
 
 
-### compatible boards
+## setup on emulator(general)
+
+just set buttons by pressing it
+
+
+
+
+## compatible boards
 
 for `SNES_gamepad` class/interface, theoretically, _any arduino compatible board should do_. we use only arduino encapsulated simple commands and the protocol is not costly (see [this](https://github.com/marcosassis/gamepaduino/wiki/SNES#highly-optimized-snes_multiplayer-class) for remarks about SNES multiplayer implementation).
 
 for my [ArduinoJoystickLibrary interface](https://github.com/marcosassis/gamepaduino/wiki/SNES#use-as-a-joystickgamepad-usb-hid-device-class) see [supported boards](https://github.com/MHeironimus/ArduinoJoystickLibrary/wiki/Supported-Boards) of this library
 
 
-### all you have to do
+
+
+## available pins
+
+any digital pin will work for this SNES gamepad interface
+
+
+
+
+## multiplayer
+
+examples -> gamepad -> SNES_usb_multiplayer
+
+please refer to [highly-optimized-snes_multiplayer-class](https://github.com/marcosassis/gamepaduino/wiki/SNES#highly-optimized-snes_multiplayer-class) for details on my protocol implementation
+
+`multiplayer` functionality depends on [LinkedList library](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality). please read 
+instructions and install this library.
+
+`multiplayer` is turn on by default. if you don't to install this library (let's say you have only 1 controller (for now)), you can opt-out multiplayer by define `_GAMEPAD_N64_SINGLEPLAYER` macro before include `gamepad` files.
+
+
+
+
+## all you have to do
 
 to play SNES games with a `pro micro` board (or another ATmega32U4 based board, as `arduino leonardo`) on your computer
 
@@ -53,6 +88,8 @@ is
 [^1] (this turns on USB/HID IDs as `hidReportId=gamepadobj.id+2`. so if you're plugging different boards on same computer with same IDs, they'll conflict.)
 
 
+
+
 ## tests made
 
 _os meus controles de SNES são ~~piratão~~paralelos_
@@ -64,26 +101,6 @@ todo: decide whether tests with 2 SNES controllers (on 1 pro micro) + 2 N64 cont
 also refer to history (below)
 
 
-## setup on emulator(general)
-
-just set buttons by pressing it
-
-
-## available pins
-
-any digital pin will work for this SNES gamepad interface
-
-
-## multiplayer
-
-examples -> gamepad -> SNES_usb_multiplayer
-
-please refer to [highly-optimized-snes_multiplayer-class](https://github.com/marcosassis/gamepaduino/wiki/SNES#highly-optimized-snes_multiplayer-class) for details on my protocol implementation
-
-`multiplayer` functionality depends on [LinkedList library](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality). please read 
-instructions and install this library.
-
-`multiplayer` is turn on by default. if you don't to install this library (let's say you have only 1 controller (for now)), you can opt-out multiplayer by define `_GAMEPAD_N64_SINGLEPLAYER` macro before include `gamepad` files.
 
 
 ## history
