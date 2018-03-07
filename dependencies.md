@@ -13,7 +13,8 @@ download and install:
   * = this library
 * [LinkedList](https://github.com/ivanseidel/LinkedList)
   * -> for `multiplayer` ["module"](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality)/functionality trough `gamepad` library
-  * this functionality is **turn on by default** - see details below on how to turn off this you you only have 1 gamepad
+  * this functionality is **turn on by default**
+  * (see details below on how to turn off this you you only have 1 gamepad)
 * [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)
   * -> an [adaptor](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module) for this library is provided, so you can turn your `ATmega32U4` based board (such as `pro micro` or `leonardo`) into a USB HID device class gamepad/joystik (that's: plug&play on any computer)
   * this is **optional**, you only have to include if you want to go USB (but of course.)
