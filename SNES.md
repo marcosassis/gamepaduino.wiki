@@ -58,6 +58,8 @@ any digital pin will work for this SNES gamepad interface
 
 examples -> gamepad -> SNES_usb_multiplayer
 
+<https://github.com/marcosassis/gamepaduino/wiki/SNES#highly-optimized-snes_multiplayer-class>
+
 ## history
 
 change log and commentaries
