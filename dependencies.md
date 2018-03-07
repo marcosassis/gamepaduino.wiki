@@ -7,20 +7,20 @@ each dependency is described on it's respective module. this pages details licen
 download and install:
 
 * [gamepad](https://github.com/marcosassis/gamepaduino) = this library
-* [LinkedList](https://github.com/ivanseidel/LinkedList) -> for `multiplayer` module/functionality trough `gamepad` library
+* [LinkedList](https://github.com/ivanseidel/LinkedList) -> for `multiplayer` ["module"](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality)/functionality trough `gamepad` library
 * [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary) -> an [adaptor](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module) for this library is provided, so you can turn your `ATmega32U4` based board (such as `pro micro` or `leonardo`) into a USB HID device class gamepad/joystik (that's: plug&play on any computer)
 * _open examples_
 
 
 ## general
 
-you have great functionality out-of-the-box with `gamepad` library bare-bones, such as physical interfaces with oldschool gamepads [for now we have nice working [n64](https://github.com/marcosassis/gamepaduino/wiki/N64) and [SNES](https://github.com/marcosassis/gamepaduino/wiki/SNES) controllers interfaces, both multiplayer].
+you have great functionality out-of-the-box with `gamepad` library bare-bones, such as physical interfaces with oldschool gamepads [for now we have nice working [N64](https://github.com/marcosassis/gamepaduino/wiki/N64) and [SNES](https://github.com/marcosassis/gamepaduino/wiki/SNES) controllers interfaces, both multiplayer].
 
 but with some third party libraries† the game goes crazy!! as an example, if you install [ArduinoJoystickLibrary](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module), you can open examples -> gamepad -> *_usb_multiplayer (N64 and SNES out-of-the box) and that is it. with very few lines of code, some wiring [no, please don't cut these precious relics] and an emulator, just that, and you'll probably have a great experience already. and most important: you can mod everything! **it's not another cheap industrial-closed product faded to obsolescence, it's a dynamic thing, a hardware that you can program (easily).**
 
 † (and your own interface for `gamepad` library! if you're interested, please tell me, sure we can collaborate. the idea is that with a nice unique interface, it'll be easier and pleasanter to make other protocols, so to be used the same way.)
 
-this library, specially the physical interfaces, is also thanks to many references found online: I just re-wrote the codes (by folowing protocol descriptions/pseudo-code, other arduino codes and other sources), **some nice people did all the job of reverse engineering all this things.** and then come all this knowledge collectively build along many cycles of collaborations, code writings and re-, projects and tutorials spread along the web. thank you very much.
+this library, specially the physical interfaces, is also thanks to many references found online: I just re-wrote the codes (by following protocol descriptions/pseudo-code, other arduino codes and other sources), **some nice people did all the job of reverse engineering all this things.** and then come all this knowledge collectively build along many cycles of collaborations, code writings and re-writings, projects and tutorials spread along the web. thank you very much.
 
 
 
