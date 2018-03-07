@@ -49,7 +49,7 @@ for `multiplayer` functionality, you have to [download&install](https://github.c
 
 ## for `gamepad_joystick_adapter` module
 
-`gamepad_joystick` template class is an _adaptor project pattern_ to allow use `gamepad` library's structured interface in conjunct with functionality provided by **ArduinoJoystickLibrary**. 
+`gamepad_joystick` template class is an _adaptor project pattern_ class created to allow use `gamepad` library's structured interface in conjunct with functionality provided by **ArduinoJoystickLibrary**. 
 
 ### ArduinoJoystickLibrary
 
