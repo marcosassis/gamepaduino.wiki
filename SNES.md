@@ -1,6 +1,9 @@
 # [super nintendo] SNES controller interface
 
-for arduino | pro micro
+for arduino compatible boards
+
+
+
 
 ## use
 
