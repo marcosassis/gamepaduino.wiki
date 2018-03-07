@@ -69,14 +69,6 @@ please refer to [highly-optimized-snes_multiplayer-class](https://github.com/mar
 
 change log and commentaries
 
-### manete de SNES ok
-
-> tests realized with killer instinct on ZSNES (and also Project64, both killers instincts hehe), working great, the same way than with N64 controller: simplest(naïve) implementation
-> 
-> example added, soon on wiki too (N64 is already available!)
-> 
-> [[1]](https://github.com/marcosassis/gamepaduino/commit/b6fd9e484cafaaf3299a4d3ae59b31a9a8d6e0fc)
-
 
 ### highly optimized SNES_multiplayer class
 
@@ -89,3 +81,12 @@ change log and commentaries
 > first gametest with 2 controllers on ZSNES was perfect. the reading rate of this example must be way faster than original console.
 > 
 > [[2]](https://github.com/marcosassis/gamepaduino/commit/f2bbe5b437b3df76705ce150e26be7890e32e00f)
+
+
+### manete de SNES ok
+
+> tests realized with killer instinct on ZSNES (and also Project64, both killers instincts hehe), working great, the same way than with N64 controller: simplest(naïve) implementation
+> 
+> example added, soon on wiki too (N64 is already available!)
+> 
+> [[1]](https://github.com/marcosassis/gamepaduino/commit/b6fd9e484cafaaf3299a4d3ae59b31a9a8d6e0fc)
