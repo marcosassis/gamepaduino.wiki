@@ -4,7 +4,7 @@ for arduino | pro micro
 
 ## use
 
-download [gamepad library for arduino](https://github.com/marcosassis/gamepaduino), unzip, rename folder to gamepad and move to libraries folder on arduino folder. then open examples N64_*. now, read this page, have fun, and please feedback me.
+download [`gamepad` library for arduino](https://github.com/marcosassis/gamepaduino), unzip, rename folder to gamepad and move to libraries folder on arduino folder. then open examples N64_*. now, read this page, have fun, and please feedback me.
 
 > soon i'll provide here more information about pinout and plugging, as the same for the protocol. but for now you can just google and read the same sources i found, it's _de boa_.
 
@@ -19,7 +19,7 @@ this is used by this nice [ArduinoJoystickLibrary](https://github.com/MHeironimu
 
 ### compatible boards
 
-for SNES_gamepad class/interface, theoretically, _any arduino compatible board shold do_. we use only arduino encapsulated simple commands and the protocol is not costly (see [this](https://github.com/marcosassis/gamepaduino/wiki/SNES#highly-optimized-snes_multiplayer-class) for remarks about SNES multiplayer implementation).
+for `SNES_gamepad` class/interface, theoretically, _any arduino compatible board should do_. we use only arduino encapsulated simple commands and the protocol is not costly (see [this](https://github.com/marcosassis/gamepaduino/wiki/SNES#highly-optimized-snes_multiplayer-class) for remarks about SNES multiplayer implementation).
 
 for my [ArduinoJoystickLibrary interface](https://github.com/marcosassis/gamepaduino/wiki/SNES#use-as-a-joystickgamepad-usb-hid-device-class) see [supported boards](https://github.com/MHeironimus/ArduinoJoystickLibrary/wiki/Supported-Boards) of this library
 
@@ -71,6 +71,11 @@ any digital pin will work for this SNES gamepad interface
 examples -> gamepad -> SNES_usb_multiplayer
 
 please refer to [highly-optimized-snes_multiplayer-class](https://github.com/marcosassis/gamepaduino/wiki/SNES#highly-optimized-snes_multiplayer-class) for details on my protocol implementation
+
+`multiplayer` functionality depends on [LinkedList library](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality). please read 
+instructions and install this library.
+
+`multiplayer` is turn on by default. if you don't to install this library (let's say you have only 1 controller (for now)), you can opt-out multiplayer by define `_GAMEPAD_N64_SINGLEPLAYER` macro before include `gamepad` files.
 
 
 ## history
