@@ -1,6 +1,6 @@
 # `gamepad` library dependencies
 
-each dependency is described on it's respective module. this pages details license terms and lists everything needed to go (full load)[https://github.com/marcosassis/gamepaduino/wiki/dependencies#full-load-no-shcheat].
+each dependency is described on it's respective module. this pages details license terms and lists everything needed to go [full load](https://github.com/marcosassis/gamepaduino/wiki/dependencies#full-load-no-shcheat).
 
 you have great functionality out-of-the-box with `gamepad` library bare-bones, such as physical interfaces with oldschool gamepads [for now we have nice working [n64](https://github.com/marcosassis/gamepaduino/wiki/N64) and [SNES](https://github.com/marcosassis/gamepaduino/wiki/SNES) controllers interfaces, both multiplayer].
 
