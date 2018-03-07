@@ -21,7 +21,7 @@ this is used by this cute [ArduinoJoystickLibrary](https://github.com/MHeironimu
 
 for SNES_gamepad class/interface, theoretically, _any arduino compatible board shold do_. we use only arduino encapsulated simple commands and the protocol is not costly (see [this](https://github.com/marcosassis/gamepaduino/wiki/SNES#highly-optimized-snes_multiplayer-class) for remarks about SNES multiplayer implementation).
 
-for my [ArduinoJoystickLibrary interface](https://github.com/marcosassis/gamepaduino/wiki/N64#use-as-a-joystickgamepad-usb-hid-device-class) see [supported boards](https://github.com/MHeironimus/ArduinoJoystickLibrary/wiki/Supported-Boards) of this library
+for my [ArduinoJoystickLibrary interface](https://github.com/marcosassis/gamepaduino/wiki/SNES#use-as-a-joystickgamepad-usb-hid-device-class) see [supported boards](https://github.com/MHeironimus/ArduinoJoystickLibrary/wiki/Supported-Boards) of this library
 
 
 ### all you have to do
