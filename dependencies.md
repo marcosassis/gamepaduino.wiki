@@ -2,6 +2,9 @@
 
 each dependency is described on it's respective module. this pages details license terms and lists everything needed to go [full load](https://github.com/marcosassis/gamepaduino/wiki/dependencies#full-load-no-shcheat).
 
+
+
+
 ### full load, no sh*cheat
 
 download and install:
@@ -13,8 +16,10 @@ download and install:
   * this functionality is **turn on by default** [see details below on how to turn off this you you only have 1 gamepad]
 * [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)
   * -> an [adaptor](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module) for this library is provided, so you can turn your `ATmega32U4` based board (such as `pro micro` or `leonardo`) into a USB HID device class gamepad/joystik (that's: plug&play on any computer)
-  * (this is optional, you only have to include if you want to go USB (but of course.))
+  * this is **optional**, you only have to include if you want to go USB (but of course.)
 * _open examples_
+
+
 
 
 ## general
@@ -40,6 +45,9 @@ it depends only on this external module:
 
 * LinkedList: you can install via arduino's libraries manager. see details below.
 
+
+
+
 ### LinkedList
 
 for `multiplayer` functionality, you have to [download&install](https://github.com/ivanseidel/LinkedList) and agree to **LinkedList**'s license [terms]((https://github.com/ivanseidel/LinkedList/blob/master/LICENSE.txt)), which is **MIT License**:
@@ -47,9 +55,16 @@ for `multiplayer` functionality, you have to [download&install](https://github.c
 > A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
 
 
+
+
 ## for `gamepad_joystick_adapter` module
 
+this is **optional**, you don't have to include nor download ArduinoJoystickLibrary if you don't want to go USB
+
 `gamepad_joystick` template class is an _adaptor project pattern_ class created to allow use `gamepad` library's structured interface in conjunct with functionality provided by **ArduinoJoystickLibrary**. 
+
+
+
 
 ### ArduinoJoystickLibrary
 
