@@ -2,11 +2,13 @@
 
 each dependency is described on it's respective module. this pages details license terms and lists everything needed to go full load.
 
-you have great functionality out-of-the-box with `gamepad` library bare-bones, such as physical interfaces with oldschool gamepads [for now we have nice working [n64](https://github.com/marcosassis/gamepaduino/wiki/N64) and [SNES](https://github.com/marcosassis/gamepaduino/wiki/SNES) controllers interfaces, both multiplayer]
+you have great functionality out-of-the-box with `gamepad` library bare-bones, such as physical interfaces with oldschool gamepads [for now we have nice working [n64](https://github.com/marcosassis/gamepaduino/wiki/N64) and [SNES](https://github.com/marcosassis/gamepaduino/wiki/SNES) controllers interfaces, both multiplayer].
 
-but with some third party libraries† the game goes crazy!! 
+but with some third party libraries† the game goes crazy!! as an example, if you install [ArduinoJoystickLibrary](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module), you can open examples -> gamepad -> *_usb_multiplayer (N64 and SNES out-of-the box) and that is it. with very few lines of code, some wiring [no, please don't cut this precious relics] and an emulator, just that, and you'll probably have a great experience already. and most important: you can mod everything! **it's not another cheap industrial-closed product faded to obsolescence, it's a dynamic thing, a hardware that you can program (easily).**
 
-† (and your own interface for `gamepad` library! if you're interested, please tell me, sure we can collaborate)
+† (and your own interface for `gamepad` library! if you're interested, please tell me, sure we can collaborate. the idea is that with a nice unique interface, it'll be easier and pleasanter to make other protocols, so to be used the same way.)
+
+this library, specially the physical interfaces, is also thanks to many references found online: I just re-wrote the codes (by folowing protocol descriptions/pseudo-code, other arduino codes and other sources), **some nice people did all the job of reverse engineering all this things.** and then come all this knowledge collectively build along many cycles of collaborations, code writings and re-, projects and tutorials spread along the web. thank you very much.
 
 
 ## for `multiplayer` module/functionality
