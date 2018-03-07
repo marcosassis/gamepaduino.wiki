@@ -11,6 +11,16 @@ but with some third party libraries† the game goes crazy!! as an example, if y
 this library, specially the physical interfaces, is also thanks to many references found online: I just re-wrote the codes (by folowing protocol descriptions/pseudo-code, other arduino codes and other sources), **some nice people did all the job of reverse engineering all this things.** and then come all this knowledge collectively build along many cycles of collaborations, code writings and re-, projects and tutorials spread along the web. thank you very much.
 
 
+## full load, no shit
+
+download and install:
+
+* [gamepad](https://github.com/marcosassis/gamepaduino)
+* [LinkedList](https://github.com/ivanseidel/LinkedList)
+* [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)
+* open examples
+
+
 ## for `multiplayer` module/functionality
 
 `multiplayer` is turn on by default
