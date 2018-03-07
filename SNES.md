@@ -1,6 +1,60 @@
 # [super nintendo] SNES controller interface
 
-for arduino
+for arduino | pro micro
+
+## use
+
+download [gamepad library for arduino](https://github.com/marcosassis/gamepaduino), unzip, rename folder to gamepad and move to libraries folder on arduino folder. then open examples N64_*. now, read this page, have fun, and please feedback me.
+
+> soon i'll provide here more information about pinout and plugging, as the same for the protocol. but for now you can just google and read the same sources i found, it's _de boa_.
+
+### use as a joystick/gamepad USB HID device class
+
+this means that the `pro micro` will be recognized by OS (any) as a device of class HID (Human Interface Device Class), of the USB (and HID) specifications
+
+and happily arduino provide us with [PluggableUSB](https://github.com/arduino/arduino/wiki/pluggableusb-and-pluggablehid-howto) interface, that is included in the default arduino environment.
+
+this is used by this cute [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary). someday i'll interface directly from PluggableUSB, but now this library already provides an [adaptor class](https://en.wikipedia.org/wiki/Adapter_pattern) for ArduinoJoystickLibrary. so as the [license](https://github.com/MHeironimus/ArduinoJoystickLibrary/blob/master/LICENSE) is the same, and one can easily download this from arduino built in library manager (this is almost [all you have to do](https://github.com/marcosassis/gamepaduino/wiki/N64#all-you-have-to-do)), this file is already included in `gamepad_joystick_adapter.h`
+
+### all you have to do
+
+to play SNES games with a `pro micro` board (or another ATmega32U4 based board, as `arduino leonardo`) on your computer
+
+is
+
+* download&install [gamepad library for arduino](https://github.com/marcosassis/gamepaduino)
+* if you're willing to use it as a plug and play USB HID joystick/gamepad
+  * download&install [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)
+  * open example N64_usb_*player, plug pins and edit sketch accordingly
+* available at the moment:
+  * pins: any DIO
+  * IDs: 1,2,3,4 [^1]
+* choose your favorite way of testing
+  * and playing! i recommend [ZSNES](http://www.zsnes.com/)
+  * [setup]() your controller input
+* if your board serial communication LEDs are blinking as you press buttons, it's probably working
+
+[^1] (this turns on USB/HID IDs as `hidReportId=gamepadobj.id+2`. so if you're plugging different boards on same computer with same IDs, they'll conflict.)
+
+
+## tests made
+
+todo: report tests made with 4 SNES controllers (analogous to [tests with N64 controllers](https://github.com/marcosassis/gamepaduino/wiki/N64#tests-made), please refer to this link)
+
+todo: decide whether tests with 2 SNES controllers (on 1 pro micro) + 2 N64 controllers (on 1 another pro micro) will be reported here or elsewhere
+
+
+## setup on emulator(general)
+
+just set buttons by pressing it
+
+## available pins
+
+any digital pin will work for this SNES gamepad interface
+
+## multiplayer
+
+examples -> gamepad -> SNES_usb_multiplayer
 
 ## history
 
