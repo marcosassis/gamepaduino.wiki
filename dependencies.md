@@ -49,7 +49,11 @@ for `multiplayer` functionality, you have to [download&install](https://github.c
 
 ## for `gamepad_joystick_adapter` module
 
-`gamepad_joystick`template class is an _adaptor project pattern_ to allow use `gamepad` library structured interface in conjunct with functionality provided by [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary). so.., you have to download&install it and agree to **ArduinoJoystickLibrary**'s license [terms]((https://github.com/MHeironimus/ArduinoJoystickLibrary/blob/master/LICENSE)), which is **GNU Lesser General Public License v3.0**:
+`gamepad_joystick` template class is an _adaptor project pattern_ to allow use `gamepad` library's structured interface in conjunct with functionality provided by **ArduinoJoystickLibrary**. 
+
+### ArduinoJoystickLibrary
+
+... so, you have to download&install it and agree to [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)'s license [terms]((https://github.com/MHeironimus/ArduinoJoystickLibrary/blob/master/LICENSE)), which is **GNU Lesser General Public License v3.0**:
 
 > Permissions of this copyleft license are conditioned on making available complete source code of licensed works and modifications under the same license or the GNU GPLv3. Copyright and license notices must be preserved. Contributors provide an express grant of patent rights. However, a larger work using the licensed work through interfaces provided by the licensed work may be distributed under different terms and without source code for the larger work.
 
