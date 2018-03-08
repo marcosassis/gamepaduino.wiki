@@ -26,7 +26,7 @@ decide whether make an adaptor class for MIDIUSB library
 ## USB HID
 
 ```
-the same about keep joystick arduino library adaptor class as 'primary' (will be always available,
-this library is fine)
+the same about keep joystick arduino library adaptor class as 'primary'
+(will be always available, this library is fine)
 ```
 [`PluggableHID `](https://github.com/arduino/arduino/wiki/pluggableusb-and-pluggablehid-howto)
