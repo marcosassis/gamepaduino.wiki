@@ -23,6 +23,8 @@ decide whether make an adaptor class for MIDIUSB library
 ```
 [`PluggableUSB`](https://github.com/arduino/arduino/wiki/pluggableusb-and-pluggablehid-howto)
 
+[`why we are not going to use arduino_midi_library`](https://github.com/FortySevenEffects/arduino_midi_library/issues/52)
+
 ## USB HID
 
 ```
