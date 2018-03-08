@@ -18,6 +18,8 @@ then, here's basically [`"all you have to do"`](https://github.com/marcosassis/g
 
 ### use as a joystick/gamepad USB HID device class
 
+todo: move this section to own page
+
 this means that the `pro micro` will be recognized by OS (any) as a device of class HID (Human Interface Device Class), of the USB (and HID) specifications
 
 and happily arduino provide us with [PluggableUSB](https://github.com/arduino/arduino/wiki/pluggableusb-and-pluggablehid-howto) interface, that is included in the default arduino environment.
