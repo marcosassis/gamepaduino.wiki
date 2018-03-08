@@ -20,4 +20,4 @@ download and install (copy into arduino install folder /libraries):
 * everything you need to [interface N64 controllers](https://github.com/marcosassis/gamepaduino/wiki/N64)
 * everything you need to [interface SNES controllers](https://github.com/marcosassis/gamepaduino/wiki/SNES)
 
-_please tell me if you have doubts about anything_
+_please tell me if you have doubts about anything here_
