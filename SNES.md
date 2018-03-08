@@ -18,7 +18,7 @@ then, here's basically [`"all you have to do"`](https://github.com/marcosassis/g
 
 ### use as a joystick/gamepad USB HID device class
 
-todo: move this section to own page
+> _todo: move this section to own page_
 
 this means that the `pro micro` will be recognized by OS (any) as a device of class HID (Human Interface Device Class), of the USB (and HID) specifications
 
