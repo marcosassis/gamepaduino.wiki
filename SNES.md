@@ -119,7 +119,7 @@ change log and commentaries
 > 
 > [edit: _that time_ with 4 controllers (and my initial midi interface draft), we notice some delay. i don't have the 4 controllers anymore, now i have only 2 _and no delay noticeable_]
 > 
-> [edit: and worst, **in this naive multiplayer cycle, each controller was reported with its state on a different latch/moment.** now all controllers will latch and be read together (faster), making this a great example of importance of structured interface `multiplayer` (and coherent specializations/derivatives) on this **important semantic and functionality point.** the intent is to make real playing most similar possible to original consoles, working in conjunct with great **open** sources (emulators, arduino code and examples, tutorials, rev.eng. reports, etc).]
+> [edit: and worst, **in this naive multiplayer cycle, each controller was reported with its state on a different latch/moment.** now all controllers will be latched and clocked/read together (faster), making this a great example of importance of structured interface `multiplayer` (and coherent specializations/derivatives) on this **important semantic and functionality point.** the intent is to make real playing most similar possible to original consoles, working in conjunct with great **open** sources (emulators, arduino code and examples, tutorials, rev.eng. reports, etc).]
 > 
 > first gametest with 2 controllers on ZSNES was perfect. the reading rate of this example must be way faster than original console. [todo: find sources]
 > 
