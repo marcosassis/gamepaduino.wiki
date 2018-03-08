@@ -60,7 +60,7 @@ for `multiplayer` functionality, you have to download&install [LinkedList](https
 
 ## for `gamepad_joystick_adapter` module
 
-this is **optional**, you don't have to include nor download ArduinoJoystickLibrary if you don't want to go USB
+this is **optional**, you don't have to include `gamepad_joystick_adapter.h`(that includes `Joystick.h`) nor download ArduinoJoystickLibrary if you don't want to go USB.
 
 `gamepad_joystick` template class is an _adaptor project pattern_ class created to allow use `gamepad` library's structured interface in conjunct with functionality provided by: 
 
