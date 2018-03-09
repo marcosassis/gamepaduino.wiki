@@ -44,7 +44,7 @@ to **opt-out** (turn off, don't compile neither include) `multiplayer` functiona
 
 it depends only on this external module:
 
-* **LinkedList**: you can install via arduino's libraries manager. see details below.
+* **LinkedList**: you can install by download and copy to libraries folder. see details below.
 
 
 
