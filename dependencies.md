@@ -86,7 +86,7 @@ some utils. you don't have to install these, since when you download library the
 ### Loki
 
 * Loki minimalist `STATIC_CHECK` is helpful with some template classes (that deals with static allocated resources)
-* (maybe others, i will list here)
+* (maybe also other files, i will list here)
 
 ```
 // The Loki Library
