@@ -81,7 +81,7 @@ this is **optional**, you don't have to include `gamepad_joystick_adapter.h`(tha
 
 ## files redistributed in library
 
-some utils. you don't have to install these, since when you download library they are already include. but you have to agree to terms.
+some utils. you don't have to install these, since when you download library they are already included in subfolders. but you have to agree to terms.
 
 ### Loki
 
