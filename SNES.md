@@ -61,7 +61,7 @@ please refer to [highly-optimized-snes_multiplayer-class](https://github.com/mar
 `multiplayer` functionality depends on [LinkedList library](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality). please read 
 instructions and install this library.
 
-`multiplayer` is **turn on by default**. if you don't to install this library, and don't use (i.e. include/compile) this functionality (let's say you have only 1 controller (for now)), you can opt-out multiplayer by define `_GAMEPAD_SNES_SINGLEPLAYER` macro before include `gamepad` files. [more details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality)
+`multiplayer` is **turn on by default**. if you don't want to install this library and don't compile at all this functionality (let's say you have only 1 controller (for now)), you can opt-out multiplayer by define `_GAMEPAD_SNES_SINGLEPLAYER` macro before include `gamepad` files. [more details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality)
 
 
 
