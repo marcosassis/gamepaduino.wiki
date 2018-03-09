@@ -79,7 +79,7 @@ is
 * `multiplayer`: if you have more than 1 controller of any kind (and/or plan to _make_ your own)
   * download&install [LinkedList](https://github.com/ivanseidel/LinkedList) ([details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality))
   * this is turn on by default and LinkedList is included internally, do more nothing, just use `multiplayer` class
-  * **if you don't** want this module, it's easy to turn it [off]
+  * **if you don't** want this module, it's easy to turn it [off](https://github.com/marcosassis/gamepaduino/wiki/N64#multiplayer)
 * _google for information about controller pinout and protocol_ (soon here)
 * available at the moment:
   * pins: any DIO
