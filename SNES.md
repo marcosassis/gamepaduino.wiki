@@ -29,7 +29,7 @@ this is used by this nice [ArduinoJoystickLibrary](https://github.com/MHeironimu
 
 
 
-## setup on emulator(general)
+### setup on emulator(general)
 
 just set buttons by pressing it
 
