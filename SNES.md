@@ -83,13 +83,13 @@ is
 * _google for information about controller pinout and protocol_ (soon here)
 * available at the moment:
   * pins: any DIO
-  * IDs: 1,2,3,4 [^1]
+  * IDs: 1,2,3,4 †
 * choose your favorite way of testing
   * and playing! i recommend [ZSNES](http://www.zsnes.com/)
   * [setup](https://github.com/marcosassis/gamepaduino/wiki/SNES#setup-on-emulatorgeneral) your controller input
 * if your board serial communication LEDs are blinking as you press buttons, it's probably working
 
-[^1] (this turns on USB/HID IDs as `hidReportId=gamepadobj.id+2`. so if you're plugging different boards on same computer with same IDs, they'll conflict.)
+† (this turns on USB/HID IDs as `hidReportId=gamepadobj.id+2`. so if you're plugging different boards on same computer with same IDs, they'll conflict.)
 
 
 
