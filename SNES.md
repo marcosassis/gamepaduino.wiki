@@ -64,7 +64,7 @@ please refer to [highly-optimized-snes_multiplayer-class](https://github.com/mar
 `multiplayer` functionality depends on [LinkedList library](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality). please read 
 instructions and install this library.
 
-`multiplayer` is **turn on by default**. if you don't to install this library, and don't use (i.e. include/compile) this functionality (let's say you have only 1 controller (for now)), you can opt-out multiplayer by define `_GAMEPAD_N64_SINGLEPLAYER` macro before include `gamepad` files.
+`multiplayer` is **turn on by default**. if you don't to install this library, and don't use (i.e. include/compile) this functionality (let's say you have only 1 controller (for now)), you can opt-out multiplayer by define `_GAMEPAD_N64_SINGLEPLAYER` macro before include `gamepad` files. [more details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality)
 
 
 
@@ -81,6 +81,7 @@ is
   * open example N64_usb_*player, plug pins and edit sketch accordingly
 * `multiplayer`: if you have more than 1 controller of any kind (and/or plan to _make_ your own)
   * download&install [LinkedList](https://github.com/ivanseidel/LinkedList) ([details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality))
+  * **if you don't** want this module, it's easy to turn it [off]
 * _google for information about controller pinout and protocol_ (soon here)
 * available at the moment:
   * pins: any DIO
