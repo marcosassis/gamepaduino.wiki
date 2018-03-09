@@ -18,16 +18,13 @@ then, here's basically [`"all you have to do"`](https://github.com/marcosassis/g
 
 ### use as a joystick/gamepad USB HID device class
 
-> _todo: move this section to own page_
-
 this means that the `pro micro` will be recognized by OS (any) as a device of class HID (Human Interface Device Class), of the USB (and HID) specifications
 
 and happily arduino provide us with [PluggableUSB](https://github.com/arduino/arduino/wiki/pluggableusb-and-pluggablehid-howto) interface, that is included in the default arduino environment.
 
 this is used by this nice [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary). someday i'll interface directly from PluggableUSB, but now this library already provides an [adaptor class](https://en.wikipedia.org/wiki/Adapter_pattern) for ArduinoJoystickLibrary. so as the [license](https://github.com/MHeironimus/ArduinoJoystickLibrary/blob/master/LICENSE) is the same, and one can easily download this from arduino built in library manager (this is almost [all you have to do](https://github.com/marcosassis/gamepaduino/wiki/N64#all-you-have-to-do)), this file is already included in `gamepad_joystick_adapter.h`
 
-**if you don't want** to use the usb joystick capabilities of your board (or it doesn't have them, a pity), you still can use this nice N64 controller interface (soon it'll be tested on an `arduino pro mini`, example and reports here) for inputting 
-commands to your board (you always can control whatever you want with your original oldschool gamepad). see [here](https://github.com/marcosassis/gamepaduino/wiki/dependencies#general) for considerations. as [`gamepad_joystick_adapter` module](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module) is **optional**, if you won't use it, just don't include it.
+**if you don't want** to use the usb joystick capabilities of your board (or it doesn't have them, a pity), you still can use this nice SNES controller interface (soon it'll be tested on an `arduino pro mini`, example and reports here) for inputting commands to your board (you always can control whatever you want with your original oldschool gamepad). see [here](https://github.com/marcosassis/gamepaduino/wiki/dependencies#general) for considerations. as [`gamepad_joystick_adapter` module](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module) is **optional**, if you won't use it, just don't include it.
 
 
 
