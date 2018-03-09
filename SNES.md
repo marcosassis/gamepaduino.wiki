@@ -7,11 +7,11 @@ for arduino compatible boards
 
 ## use
 
-download [`gamepad` library for arduino](https://github.com/marcosassis/gamepaduino), unzip, rename folder to gamepad and move to libraries folder on arduino folder. then open examples N64_*. now, read this page, have fun, and _please_ feedback me.
+download [`gamepad` library for arduino](https://github.com/marcosassis/gamepaduino), unzip, rename folder to gamepad and move to libraries folder on arduino folder. then open examples SNES_*. now, read this page, have fun, and _please_ feedback me.
 
 > soon i'll provide here more information about **pinout** and **plugging**, as the same for the protocol. but for now you can just google and read the same sources i found, it's _de boa_.
 
-then, here's basically [`"all you have to do"`](https://github.com/marcosassis/gamepaduino/wiki/N64#all-you-have-to-do) (but you _should_ read this entire page)
+then, here's basically [`"all you have to do"`](https://github.com/marcosassis/gamepaduino/wiki/SNES#all-you-have-to-do) (but you _should_ read this entire page)
 
 
 
@@ -22,7 +22,7 @@ this means that the `pro micro` will be recognized by OS (any) as a device of cl
 
 and happily arduino provide us with [PluggableUSB](https://github.com/arduino/arduino/wiki/pluggableusb-and-pluggablehid-howto) interface, that is included in the default arduino environment.
 
-this is used by this nice [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary). someday i'll interface directly from PluggableUSB, but now this library already provides an [adaptor class](https://en.wikipedia.org/wiki/Adapter_pattern) for ArduinoJoystickLibrary. so as the [license](https://github.com/MHeironimus/ArduinoJoystickLibrary/blob/master/LICENSE) is the same, and one can easily download this from arduino built in library manager (this is almost [all you have to do](https://github.com/marcosassis/gamepaduino/wiki/N64#all-you-have-to-do)), this file is already included in `gamepad_joystick_adapter.h`
+this is used by this nice [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary). someday i'll interface directly from PluggableUSB, but now this library already provides an [adaptor class](https://en.wikipedia.org/wiki/Adapter_pattern) for ArduinoJoystickLibrary. so as the [license](https://github.com/MHeironimus/ArduinoJoystickLibrary/blob/master/LICENSE) is the same, and one can easily download this from arduino built in library manager (this is almost [all you have to do](https://github.com/marcosassis/gamepaduino/wiki/SNES#all-you-have-to-do)), this file is already included in `gamepad_joystick_adapter.h`
 
 **if you don't want** to use the usb joystick capabilities of your board (or it doesn't have them, a pity), you still can use this nice SNES controller interface (soon it'll be tested on an `arduino pro mini`, example and reports here) for inputting commands to your board (you always can control whatever you want with your original oldschool gamepad). see [here](https://github.com/marcosassis/gamepaduino/wiki/dependencies#general) for considerations. as [`gamepad_joystick_adapter` module](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module) is **optional**, if you won't use it, just don't include it.
 
@@ -61,25 +61,25 @@ please refer to [highly-optimized-snes_multiplayer-class](https://github.com/mar
 `multiplayer` functionality depends on [LinkedList library](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality). please read 
 instructions and install this library.
 
-`multiplayer` is **turn on by default**. if you don't to install this library, and don't use (i.e. include/compile) this functionality (let's say you have only 1 controller (for now)), you can opt-out multiplayer by define `_GAMEPAD_N64_SINGLEPLAYER` macro before include `gamepad` files. [more details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality)
+`multiplayer` is **turn on by default**. if you don't to install this library, and don't use (i.e. include/compile) this functionality (let's say you have only 1 controller (for now)), you can opt-out multiplayer by define `_GAMEPAD_SNES_SINGLEPLAYER` macro before include `gamepad` files. [more details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality)
 
 
 
 
 ## all you have to do
 
-to play N64 games with a `pro micro` board (or another `ATmega32U4` based board, as `arduino leonardo`) on your computer
+to play SNES games with a `pro micro` board (or another `ATmega32U4` based board, as `arduino leonardo`) on your computer
 
 is
 
 * download&install [`gamepad` library for arduino](https://github.com/marcosassis/gamepaduino)
 * `USB HID`: if you're willing to use it as a plug and play USB HID joystick/gamepad
   * download&install [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary) ([details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module))
-  * open example N64_usb_*player, plug pins and edit sketch accordingly
+  * open example SNES_usb_*player, plug pins and edit sketch accordingly
 * `multiplayer`: if you have more than 1 controller of any kind (and/or plan to _make_ your own)
   * download&install [LinkedList](https://github.com/ivanseidel/LinkedList) ([details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality))
   * this is turn on by default and LinkedList is included internally, do more nothing, just use `multiplayer` class
-  * **if you don't** want this module, it's easy to turn it [off](https://github.com/marcosassis/gamepaduino/wiki/N64#multiplayer)
+  * **if you don't** want this module, it's easy to turn it [off](https://github.com/marcosassis/gamepaduino/wiki/SNES#multiplayer)
 * _google for information about controller pinout and protocol_ (soon here)
 * available at the moment:
   * pins: any DIO
