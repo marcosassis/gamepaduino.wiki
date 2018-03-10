@@ -40,7 +40,7 @@ this library, specially the physical interfaces, is also thanks to many referenc
 
 `multiplayer` is turn on by default
 
-to **opt-out** (turn off, don't compile neither include) `multiplayer` functionality _trough_ `gamepad` library you have to define `_GAMEPAD_N64_SINGLEPLAYER` _before_ include `gamepad` files, as exampled in `*_gamepad_usb_single.h` files. [todo: make this generic, sinc i'm telling about _through library_ semantics]
+to **opt-out** (turn off, don't compile neither include) `multiplayer` functionality _trough_ `gamepad` library you have to define `_GAMEPAD_SINGLEPLAYER` _before_ include `gamepad` files, as exampled in `*_gamepad_usb_single.h` files.
 
 it depends only on this external module:
 
