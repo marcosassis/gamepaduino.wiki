@@ -4,7 +4,7 @@
 
 # soon
 
-## input
+## `input`
 
 ```
 general way of using arduino DIO pins as controller inputs
@@ -13,9 +13,9 @@ general way of using arduino DIO pins as controller inputs
 to be compatible with all output modes
 ```
 
-## MIDI
+## `MIDI`
 
-### MIDI USB
+### `MIDI USB`
 
 ```
 decide whether make an adaptor class for MIDIUSB library
@@ -25,10 +25,20 @@ decide whether make an adaptor class for MIDIUSB library
 
 [`why we are not going to use arduino_midi_library`](https://github.com/FortySevenEffects/arduino_midi_library/issues/52)
 
-## USB HID
+## `USB HID`
 
 ```
 the same about keep joystick arduino library adaptor class as 'primary'
-(will be always available, this library is fine)
+(probably will be always available, this library is fine)
 ```
 [`PluggableHID `](https://github.com/arduino/arduino/wiki/pluggableusb-and-pluggablehid-howto)
+
+## tons of references
+
+* `super multitap`
+  * https://www.youtube.com/watch?v=J3Tz8mi9LJY
+  * https://forum.digitpress.com/forum/showthread.php?71994-4-Player-SNES-Games
+  * http://nintendo.wikia.com/wiki/Super_Multitap
+
+
+
