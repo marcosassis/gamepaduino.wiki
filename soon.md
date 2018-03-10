@@ -1,6 +1,8 @@
-[soon](https://github.com/marcosassis/gamepaduino/search?q=soon&type=Wikis&utf8=%E2%9C%93)
+[code todo](https://github.com/marcosassis/gamepaduino/search?q=todo&type=Code&utf8=%E2%9C%93)
 
-[todo](https://github.com/marcosassis/gamepaduino/search?utf8=%E2%9C%93&q=todo&type=Wikis)
+[wiki soon](https://github.com/marcosassis/gamepaduino/search?q=soon&type=Wikis&utf8=%E2%9C%93)
+
+[wiki todo](https://github.com/marcosassis/gamepaduino/search?utf8=%E2%9C%93&q=todo&type=Wikis)
 
 # soon
 
