@@ -46,4 +46,9 @@ the same about keep joystick arduino library adaptor class as 'primary'
     * http://www.jnode.org/node/2679
     * https://www.gnu.org/licenses/why-not-lgpl.html
 
+* `doxygen`?
+  * `readthedocs`?
+    * http://gamepad.readthedocs.io/en/latest/
+    * `arduinodocs`???
+      * https://github.com/circuitar/ArduinoDocs
 
