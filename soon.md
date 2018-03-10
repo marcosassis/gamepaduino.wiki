@@ -40,5 +40,10 @@ the same about keep joystick arduino library adaptor class as 'primary'
   * https://forum.digitpress.com/forum/showthread.php?71994-4-Player-SNES-Games
   * http://nintendo.wikia.com/wiki/Super_Multitap
 
+* about `licenses`
+  * `LGPL`
+    * http://www.openmhp.org/why-lgpl-and-not-gpl-9-about-licence/
+    * http://www.jnode.org/node/2679
+    * https://www.gnu.org/licenses/why-not-lgpl.html
 
 
