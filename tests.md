@@ -54,7 +54,7 @@ here, we're first oriented by (physical) things, not by modules of software (see
   - ###### with `[2x]` two [16MHz] `pro micro` boards                 : **OK**
   - ###### with `[2x]` SNES controllers on 1 `pro micro` and `[2x]` N64 controllers on another : **OK**
     - with `gamepad_joystick_adapter` (USB HID)                       : **OK**
-    - in this test i could play multiplayer on ZNES using N64 gamepads with almost as same mapping than SNES ones.
+    - in this test i could play multiplayer on ZSNES using N64 gamepads with almost as same mapping than SNES ones.
       (you can see respective files for details on `::bid` 's of these interfaces.)
       opposite is also same (on P64), except that it makes _no sense_
       (since N64 games are designed to expect more kinds of inputs than with SNES).
