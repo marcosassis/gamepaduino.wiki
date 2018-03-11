@@ -18,13 +18,13 @@
 
 #### 'proof of concept'
 
-https://github.com/marcosassis/gamepaduino/blob/master/src/midi_proto/midi_interface.h
+[a midi interface agnostic about MIDI transport](https://github.com/marcosassis/gamepaduino/blob/master/src/midi_proto/midi_interface.h)
 
 (i'm only sending commands, as it's what i need _for now_.)
 
 #### this is `midi_interface` implemented for USB using MIDIUSB library:
 
-https://github.com/marcosassis/gamepaduino/blob/master/src/midi_proto/midi_usb_interface.h
+[`midi_usb_interface`](https://github.com/marcosassis/gamepaduino/blob/master/src/midi_proto/midi_usb_interface.h)
 
 #### tested on
 
@@ -34,9 +34,7 @@ https://github.com/marcosassis/gamepaduino/blob/master/src/midi_proto/midi_usb_i
 
 #### this was one of the most funny things I ever did with arduino =]
 
-and that's why:
-
-https://github.com/marcosassis/gamepaduino/blob/master/examples/N64_usb_midi_debug/N64_usb_midi_debug.ino
+and that's [why](https://github.com/marcosassis/gamepaduino/blob/master/examples/N64_usb_midi_debug/N64_usb_midi_debug.ino)
 
 > this is a N64 controller (original) playing MIDI notes AND pitch-bending then (analog x axis)
 
