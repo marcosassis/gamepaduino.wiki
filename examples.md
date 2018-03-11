@@ -11,7 +11,9 @@ and then reopen arduino, examples -> gamepad -> __ <-
 
 > [must be](https://github.com/marcosassis/gamepaduino/wiki/N64#compatible-boards) **16MHz** necessarily, and compatible with AVR assembly instructions used
 
-examples:
+<details>
+  <summary>examples: (click to expand)</summary>
+
 * `[sparkfun] pro micro` board (it's "almost an arduino"): version: 16MHz 5V
   * _(when i say my pro micro, you know, i don't have other kind)_
   * refer to [sparkfun](https://www.sparkfun.com/products/12640)
@@ -25,8 +27,10 @@ examples:
   * `ATtiny85` it's a really charming [TODO](https://hackaday.com/2011/10/13/n64-controller-input-using-an-attiny85/) option and sure it'll be done
   * ([i have to test]()) 
 
+</details>
 
-#### 
+
+#### lean code example
 
 ```C++
 #include "N64_gamepad_usb_single.h"
@@ -38,7 +42,7 @@ void loop() {
 }
 ```
 
-### explanation
+#### explanation
 
 as minimalist as this can be (3 commands necessary: 1 include, 1 object creation, 1 read command read in loop)
 
