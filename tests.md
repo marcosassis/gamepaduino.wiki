@@ -115,16 +115,21 @@ here, we're first oriented by (physical) things, not by modules of software (see
 
   - ###### tested simultaneously: `[2x]`                              : **OK**
     - with `midi_instrument` (over my prototype `midi_usb_interface`) : **OK**
+      - [refer to](https://github.com/marcosassis/gamepaduino/wiki/tests#new-tests-with-usb-midi)
     - with `gamepad_joystick_adapter` (USB HID)                       : **OK**
-      - both with my [16MHz] `pro micro` board
+      - [refer to](https://github.com/marcosassis/gamepaduino/wiki/N64#tests-made)
+    - both with my [16MHz] `pro micro` board
 
 
 * ##### `[2x] SNES controllers`
 
   - ###### tested simultaneously: `[2x]`                              : **OK**
     - with `midi_instrument` (over my prototype `midi_usb_interface`) : **OK**
+      - [refer to](https://github.com/marcosassis/gamepaduino/wiki/tests#new-tests-with-usb-midi)
     - with `gamepad_joystick_adapter` (USB HID)                       : **OK**
-      - both with my [16MHz] `pro micro` board
+      - [refer to](https://github.com/marcosassis/gamepaduino/wiki/SNES#tests-made)
+      - [please, also refer to](https://github.com/marcosassis/gamepaduino/wiki/N64#tests-made)
+    - both with my [16MHz] `pro micro` board
   - ###### tested simultaneously: [4x]                                : **OK**      
     - > - _with previous versions / prototypes_                       : **OK**
       >   - _now everything is much more optimized,
