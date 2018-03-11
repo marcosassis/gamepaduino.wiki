@@ -13,12 +13,17 @@ and then reopen arduino, examples -> gamepad -> __ <-
 
 examples:
 * `[sparkfun] pro micro` board (it's "almost an arduino"): version: 16MHz 5V
-  * lot's of vendors around the world and generic clones (it's open hardware)
-  * so just refer to [sparkfun](https://www.sparkfun.com/products/12640) and search better what is possible, in your context
-  *_(when i say my pro micro, you know, i don't have other kind)_
-* _(below are to be tested:)_ 
-* `arduino pro mini` board (this is ""official"" arduino): also version: 16MHz 5V
-  * this also seems to be compatible
+  * _(when i say my pro micro, you know, i don't have other kind)_
+  * refer to [sparkfun](https://www.sparkfun.com/products/12640)
+    * lot's of vendors around the world and generic clones (it's open hardware)
+    * _(for buying i recommend you do your search, in your context, for best options. be like [julius](https://i.imgflip.com/1yt4fx.jpg), ever.)_
+* _to be tested_ with `gamepad` library:
+  * `arduino pro mini` board (this is ""official"" arduino): also version: 16MHz 5V
+    * this also seems to be compatible
+    * _(must be, before i have pro micro, i used other codes in mine and worked, i based this interface on these)_
+  * `uno`, `mega`, whatever
+  * `ATtiny85` it's a really charming [TODO](https://hackaday.com/2011/10/13/n64-controller-input-using-an-attiny85/) option and sure it'll be done
+  * ([i have to test]()) 
 
 
 #### 
