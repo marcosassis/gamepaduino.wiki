@@ -33,7 +33,7 @@ here, we're oriented by (physical) things, not by modules of software (see other
     - with `gamepad_joystick_adapter` (USB HID)                       : **OK**
       - both with my [16MHz] `pro micro` board
   - ###### tested simultaneously: [4x]                                : **OK**      
-    - > - _with previous versions / prototypes_                           : **OK**
+    - > - _with previous versions / prototypes_                       : **OK**
       >   - _now everything is much more optimized,
       >     i'm anxious to buy more controllers and test full load multiplayer_
       >   - _(possible: [5x] for MIDIUSB and [4x] for JoystickArduinoLibrary)_
@@ -41,9 +41,18 @@ here, we're oriented by (physical) things, not by modules of software (see other
 
 * ##### heterogeneous controllers tests/setups
 
-  - ###### with `[2x]` two [16MHz] `pro micro` boards                  : **OK**
-    - with `gamepad_joystick_adapter` (USB HID)                        : **OK**
-      - aaa
+  - ###### with `[2x]` two [16MHz] `pro micro` boards                 : **OK**
+  - ###### with `[2x]` SNES controllers on 1 `pro micro` and `[2x]` N64 controllers on another [plugged on same PC] : **OK**
+    - with `gamepad_joystick_adapter` (USB HID)                       : **OK**
+      - with `[2x]`                  : **OK**
+      -           : **OK**
+      - > 
+        > - it's important to notice that IDs on `JoystickArduinoLibrary` are the USB HID related IDs,
+        >   so you have to define non-conflicting IDs, even on different boards, and that is it
+        > - besides this, JoystickArduinoLibrary limits the effectively number of possible
+        >   endpoints to 4 (different joysticks showed by the same board)
+        > - the number of endpoints `ATmega32u4` allows are 6, one i think is for serial port (so if you don't want to program your device externally, )
+this turns on USB/HID IDs as `hidReportId=gamepadobj.id+2`
 
 
 
