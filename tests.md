@@ -42,7 +42,9 @@ and that's [why](https://github.com/marcosassis/gamepaduino/blob/master/examples
 
 #### `midi_usb_interface` is used as
 
-```
+todo: move to examples wiki page and link here
+
+```C++
 // this uses an 'interval map + tone' method for playing MIDI notes as buttons are pressed
 typedef midi_instrument<N64_gamepad>  N64_midi;
 
