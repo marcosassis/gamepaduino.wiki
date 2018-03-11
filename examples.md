@@ -1,15 +1,27 @@
-some examples of examples =]
+some examples [of choices] using examples [of _minimalist_ codes] =]
 
-for all examples, download and install (unzip into arduino install directory /libraries):
+for all [examples](https://github.com/marcosassis/gamepaduino/tree/master/examples), download and install (unzip into arduino install directory /libraries):
 [`gamepad`](https://github.com/marcosassis/gamepaduino)
 
-and reopen arduino, examples -> gamepad -> __ <-
+and then reopen arduino, examples -> gamepad -> __ <-
 
 ## N64
 
 ### N64 original controller (protocol) read by an arduino compatible board
 
-> must be **16MHz** necessarily, and compatible with AVR assembly instructions used
+> [must be](https://github.com/marcosassis/gamepaduino/wiki/N64#compatible-boards) **16MHz** necessarily, and compatible with AVR assembly instructions used
+
+examples:
+* `[sparkfun] pro micro` board (it's "almost an arduino"): version: 16MHz 5V
+  * lot's of vendors around the world and generic clones (it's open hardware)
+  * so just refer to [sparkfun](https://www.sparkfun.com/products/12640) and search better what is possible, in your context
+  *_(when i say my pro micro, you know, i don't have other kind)_
+* _(below are to be tested:)_ 
+* `arduino pro mini` board (this is ""official"" arduino): also version: 16MHz 5V
+  * this also seems to be compatible
+
+
+#### 
 
 ```C++
 #include "N64_gamepad_usb_single.h"
@@ -21,7 +33,16 @@ void loop() {
 }
 ```
 
+### explanation
+
 as minimalist as this can be (3 commands necessary: 1 include, 1 object creation, 1 read command read in loop)
 
-it's a `N64_gamepad` USB HID `-joystick_adapter (https://github.com/marcosassis/gamepaduino/wiki/N64#use-as-a-joystickgamepad-usb-hid-device-class)
+this IS a **`N64_gamepad` `USB HID` [`-joystick_adapter`](https://github.com/marcosassis/gamepaduino/wiki/N64#use-as-a-joystickgamepad-usb-hid-device-class)**, i.e. a device that _you_ programmed to command and read N64 controller 
 
+
+
+
+
+* arduino `leonardo` board (this is ""official"" arduino) too seems to be compatible
+  * does any friend would like to test this??
+  * look at 
