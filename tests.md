@@ -1,7 +1,5 @@
 # tests
 
-todo: link and organize (detail more?) test already done
-
 
 
 
