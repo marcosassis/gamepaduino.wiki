@@ -3,6 +3,10 @@
 todo: link and organize (detail more?) test already done
 
 
+## tests todo
+
+[code todo](https://github.com/marcosassis/gamepaduino/search?q=todo&type=Code&utf8=%E2%9C%93)
+
 
 ## things to test
 
@@ -56,8 +60,3 @@ here, we're oriented by (physical) things, not by modules of software (see other
         >   - this turns on USB/HID IDs as `hidReportId=gamepadobj.id+2`
 
 
-
-
-## tests todo
-
-i have to test: 2 pro micro, 
