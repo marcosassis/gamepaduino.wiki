@@ -75,9 +75,7 @@ and, **after all buttons->notes where processed**, only then, communication is f
 
 pitch bend is crazy!! =D and it's a nice way to flood this MIDI communication and feel(as we're not measuring yet) the real time behavior of this thing
 
-but if one doesn't have a N64 controller, but luckily have a SNES controller, they can test playing notes with `gamepad` too:
-
-https://github.com/marcosassis/gamepaduino/blob/master/examples/SNES_usb_midi_debug/SNES_usb_midi_debug.ino 
+but if one doesn't have a N64 controller, but luckily have a SNES controller, they can test playing notes with `gamepad` [too](https://github.com/marcosassis/gamepaduino/blob/master/examples/SNES_usb_midi_debug/SNES_usb_midi_debug.ino)
 
 
 
@@ -85,6 +83,11 @@ https://github.com/marcosassis/gamepaduino/blob/master/examples/SNES_usb_midi_de
 ## tests todo
 
 [code todo](https://github.com/marcosassis/gamepaduino/search?q=todo&type=Code&utf8=%E2%9C%93)
+
+```
+- try gamepad id 0 hehe
+- 
+```
 
 
 
@@ -95,7 +98,6 @@ here, we're first oriented by (physical) things, not by modules of software (see
 
 ```
 - test [3x] N64 c. + [2x] SNES c. on same board
-- try gamepad id 0 hehe
 - 
 ```
 
