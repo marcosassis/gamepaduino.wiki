@@ -10,7 +10,7 @@ todo: link and organize (detail more?) test already done
 
 ## things to test
 
-here, we're oriented by (physical) things, not by modules of software (see other wiki pages)
+here, we're first oriented by (physical) things, not by modules of software (see other wiki pages)
 
 ### controllers
 
