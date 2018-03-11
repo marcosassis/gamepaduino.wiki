@@ -33,18 +33,17 @@ here, we're oriented by (physical) things, not by modules of software (see other
     - with `gamepad_joystick_adapter` (USB HID)                       : **OK**
       - both with my [16MHz] `pro micro` board
   - ###### tested simultaneously: [4x]                                : **OK**      
-    - _with previous versions / prototypes_                           : **OK**
-      - _now everything is much more optimized,
-         i'm anxious to buy more controllers and test full load multiplayer_
-       
-         _(possible: [5x] for MIDIUSB and [4x] for JoystickArduinoLibrary)_
+    - > - _with previous versions / prototypes_                           : **OK**
+      >   - _now everything is much more optimized,
+      >     i'm anxious to buy more controllers and test full load multiplayer_
+      >   - _(possible: [5x] for MIDIUSB and [4x] for JoystickArduinoLibrary)_
 
 
 * ##### heterogeneous controllers tests/setups
 
   - ###### with `[2x]` two [16MHz] `pro micro` boards                  : **OK**
     - with `gamepad_joystick_adapter` (USB HID)                        : **OK**
-      - 
+      - aaa
 
 
 
