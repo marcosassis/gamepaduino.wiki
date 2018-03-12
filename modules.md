@@ -3,6 +3,12 @@
 each dependency is described on it's respective module. this pages details license terms and lists everything needed to go [full load](#full-load-no-shcheat).
 
 
+```
+
+todo: insert picture
+
+```
+
 
 
 ## list of modules
