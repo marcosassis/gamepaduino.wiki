@@ -49,7 +49,7 @@ but with some third party libraries[†](#if-youre-not-feeling-so-noob) the game
 
 and this is cool and true not so only for USB enabled boards, since communication with gamepads doesn't require USB capabilities =] (you know, this kind of message is for noobs)
 
-but _some_ of them may have its own requirements, [see for e.g.](https://github.com/marcosassis/gamepaduino/wiki/N64#compatible-boards).
+(but _some_ of them may have its own requirements, [[see for e.g.|N64#compatible-boards]].)
 
 so, specifically, right now **out-of-the-box** with-or-without USB:
 * you can use the great `buttonset`, `gamepad`, `bit_gamepad` interfaces to access the state and information about your `N64_gamepad` and `SNES_gamepad` _(for now)_
@@ -161,4 +161,4 @@ some utils. you don't have to install these, since when you download library the
 //     without express or implied warranty.
 ```
 
-> i emphatically recommend this book. 
+i emphatically recommend this book. 
