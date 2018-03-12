@@ -9,7 +9,12 @@ each dependency is described on it's respective module. this pages details licen
 
   * _general dependencies: none_
   
+  * [`multiplayer` module/functionality](#multiplayer-modulefunctionality)
+    * **_depends_** on this [minimalist] **_external_** module: [LinkedList](#LinkedList)
+    * _max number of players is not limited by this, but by each specific protocol or module_
+
   * retro game controllers/`gamepad`s interfaces implementations:
+
     * [[N64 controllers|N64]]
       * `singleplayer and multiplayer N64 protocol implementation and interface`
       * **_requires_**: [[AVR running at 16MHz|N64#compatible-boards]]
@@ -17,16 +22,14 @@ each dependency is described on it's respective module. this pages details licen
         * **`pro micro` board**: arduino/DIO pins {2,3,4,6}
           * so, max number that 1 board can drive is 4 `N64_gamepad`'s, for now
             * > [tested 2 simultaneously]
-          
+        
     * [[SNES controllers|SNES]]
       * `singleplayer and multiplayer SNES protocol implementation and interface`
       * **_requires_**: arduino-compatible
       * **_pins available_**: any DIO
         * so, max number of players on 1 board is
           * _theoretically_ unlimited by `gamepad` library, in this sense
-  * [`multiplayer` module/functionality](#multiplayer-modulefunctionality)
-    * **_depends_** on this [minimalist] **_external_** module: [LinkedList](#LinkedList)
-    * _max number of players is not limited by this, but by each specific protocol or module_
+          
   * [`gamepad_joystick_adapter` module](#gamepad_joystick_adapter-module)
     * **_depends_** on this nice **_external_** module: [ArduinoJoystickLibrary](#ArduinoJoystickLibrary)
 
