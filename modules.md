@@ -9,7 +9,7 @@ each dependency is described on it's respective module. this pages details licen
 
 * _general obligatory dependencies: none_
 
-* #### **default turn on** module/dependency:
+* #### default turn on:
 
   * #### [`multiplayer` module/functionality](#multiplayer-modulefunctionality)
     * _very easy to turn [off](#how-to-opt-out-multiplayer-and-linkedlist-dependency)_
@@ -18,7 +18,7 @@ each dependency is described on it's respective module. this pages details licen
 
 * #### retro game controllers/`gamepad`s interfaces implementations:
 
-  * ##### [[N64 controllers|N64]]
+  * #### [[N64 controllers|N64]]
     * `singleplayer and multiplayer N64 protocol implementation and interface`
     * **_requires_**: [[AVR running at 16MHz|N64#compatible-boards]]
     * **_pins available_**:
@@ -33,7 +33,7 @@ each dependency is described on it's respective module. this pages details licen
         * arduino/DIO pins `{0,1,2,3,4,5,6,7}`
           * in general arduino boards, digital pins 0..7 correspond to PD bits 0..7
       
-  * ##### [[SNES controllers|SNES]]
+  * #### [[SNES controllers|SNES]]
     * `singleplayer and multiplayer SNES protocol implementation and interface`
     * **_requires_**: arduino-compatible
     * **_pins available_**: any DIO
