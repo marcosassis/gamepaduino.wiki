@@ -22,7 +22,7 @@ each dependency is described on it's respective module. this pages details licen
     * `singleplayer and multiplayer N64 protocol implementation and interface`
     * **_requires_**: [[AVR running at 16MHz|N64#compatible-boards]]
     * **_pins available_**:
-      * **[advanced]:**
+      * _[advanced]:_
         * any _usable_ pin mapped to ATmega's PD register
         * (one day we can generalize this for other registers)
       * **`pro micro` board**:
