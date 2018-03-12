@@ -14,11 +14,11 @@ download and install:
 * [gamepad](https://github.com/marcosassis/gamepaduino)
   * = this library
 * [LinkedList](https://github.com/ivanseidel/LinkedList)
-  * -> for `multiplayer` ["module"](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality)/functionality trough `gamepad` library
-  * this functionality is **turn on by default**
-  * (see details below on how to turn off this you you only have 1 gamepad)
+  * dependency for ["module"](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality): `multiplayer`
+    * this functionality is **turn on by default**
+    * (see [details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#opt-out-multiplayer-and-linkedlist-dependency) below on how to turn off this you you only have 1 gamepad)
 * [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)
-  * -> an [adaptor](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module) for this library is provided, so you can turn your `ATmega32U4` based board (such as `pro micro` or `leonardo`) into a USB HID device class gamepad/joystik (that's: plug&play on any computer)
+  * -> an [adaptor](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module) for this library is provided, so you can turn your `ATmega32U4` based board (such as `pro micro` or `leonardo`) into a **USB HID** device class gamepad/joystik (that's: **plug&play on any computer**)
   * this is **optional**, you only have to include if you want to go USB (but of course.)
 * _open examples_
 
@@ -33,7 +33,7 @@ but see also other wiki stuff on pages menu (on the right-up))
 
 ## general
 
-you have great functionality out-of-the-box with `gamepad` library bare-bones, such as physical interfaces with oldschool gamepads [for now we have nice working [N64](https://github.com/marcosassis/gamepaduino/wiki/N64) and [SNES](https://github.com/marcosassis/gamepaduino/wiki/SNES) controllers interfaces, both multiplayer].
+you have great functionality out-of-the-box with `gamepad` library bare-bones, such as **physical interfaces with oldschool gamepads** [for now we have nice working [N64](https://github.com/marcosassis/gamepaduino/wiki/N64) and [SNES](https://github.com/marcosassis/gamepaduino/wiki/SNES) controllers interfaces, both multiplayer].
 
 but with some third party libraries† the game goes crazy!! as an example, if you install [ArduinoJoystickLibrary](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module), you can open examples -> gamepad -> *_usb_multiplayer (N64 and SNES out-of-the box) and that is it. with very few lines of code, some wiring [no, please don't cut these precious relics] and an emulator, just that, and you'll probably have a great experience already. and most important: you can mod everything! **it's not another cheap industrial-closed product faded to obsolescence, it's a dynamic thing, a hardware that you can program (easily).**
 
@@ -44,17 +44,17 @@ this library, specially the physical interfaces, is also thanks to many referenc
 
 
 
-## for `multiplayer` module/functionality
+## `multiplayer` module/functionality
 
 `multiplayer` is turn on by default
 
-### **opt-out** `multiplayer` (and LinkedList dependency)
+##### how to **opt-out** `multiplayer` (and LinkedList dependency):
 
-to **opt-out** (turn off, don't compile neither include) `multiplayer` functionality _trough_ `gamepad` library you have to define `_GAMEPAD_SINGLEPLAYER` _before_ include `gamepad` files, as exampled in `*_gamepad_usb_single.h` files.
+* to **opt-out** (turn off, don't compile neither include) `multiplayer` functionality _throughout_ `gamepad` library you have to define `_GAMEPAD_SINGLEPLAYER` _before_ include `gamepad` files, as exampled in `*_gamepad_usb_single.h` files.
 
 it depends only on this external module:
 
-* **LinkedList**: LinkedList is included internally, do more nothing, just use `multiplayer` class. see details below
+* **LinkedList**: LinkedList is included internally. see details below
 
 ### LinkedList
 
@@ -65,7 +65,7 @@ for `multiplayer` functionality, you have to download&install [LinkedList](https
 
 
 
-## for `gamepad_joystick_adapter` module
+## `gamepad_joystick_adapter` module
 
 this is **optional**, you don't have to include `gamepad_joystick_adapter.h`(that includes `Joystick.h`) nor download ArduinoJoystickLibrary if you don't want to go USB.
 
