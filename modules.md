@@ -7,11 +7,12 @@ each dependency is described on it's respective module. this pages details licen
 
 * [`gamepad` library](#general)
   * `general dependencies: none`
-  * _these items works out-of-the box_
+  * > _these items works out-of-the box_
   * controller `gamepad` interface implementation
     * [[N64|N64]] singleplayer and multiplayer N64 protocol implementation and interface
       * _requires_: board with [[AVR running at 16MHz|N64#compatible-boards]]
 * [`multiplayer` module/functionality](#multiplayer-modulefunctionality)
+  * `multiplayer` dependencies: LinkedList
 * 
 
 
