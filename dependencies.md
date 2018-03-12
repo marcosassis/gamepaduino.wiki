@@ -44,9 +44,18 @@ you have great functionality out-of-the-box with `gamepad` library bare-bones, s
 
 but with some third party libraries† the game goes crazy!! as an example, if you install [ArduinoJoystickLibrary](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module), you can open examples -> gamepad -> *_usb_multiplayer (N64 and SNES out-of-the box) and that is it. with very few lines of code, some wiring [no, please don't cut these precious relics] and an emulator, just that, and you'll probably have a great experience already. and most important: you can mod everything! **it's not another cheap industrial-closed product faded to obsolescence, it's a dynamic thing, a hardware that you can program (easily).**
 
-† (and your own interface for `gamepad` library! if you're interested, please tell me, sure we can collaborate. the idea is that with a nice unique interface, it'll be easier and pleasanter to make other protocols, so to be used the same way.)
+and this is cool and true not so only for USB enabled boards, since **communication with gamepads doesn't require USB capabilities** =] 
+
+but _some_ of them may have its own requirements, [see for e.g.](https://github.com/marcosassis/gamepaduino/wiki/N64#compatible-boards).
+
+so, specifically, **out-of-the-box without USB**: right now you can use the great `buttonset`, `gamepad`, `bit_gamepad` interfaces to access the state and information about your `N64_gamepad` and `SNES_gamepad` _(for now, hope to get more)_
+
+
 
 this library, specially the physical interfaces, is also thanks to many references found online: I just re-wrote the codes (by following protocol descriptions/pseudo-code, other arduino codes and other sources), **some nice people did all the job of reverse engineering all these things.** and then come all this knowledge collectively build along many cycles of collaborations, code writings and re-writings, projects and tutorials spread along the web. thank you very much.
+
+† (and your own interface for `gamepad` library! if you're interested, please tell me, sure we can collaborate. the idea is that with a nice unique interface, it'll be easier and pleasanter to make other protocols, so to be used the same way.)
+
 
 
 ```
