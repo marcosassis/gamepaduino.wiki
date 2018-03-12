@@ -7,7 +7,7 @@ each dependency is described on it's respective module. this pages details licen
 
 ### full load, no sh*cheat
 
-_this is just a download-link list, see other instructions on wiki if you feel noob_
+_this is just a download-link list, see other instructions on wiki if you feel noob._
 
 #### download and install:
 
@@ -24,16 +24,16 @@ _this is just a download-link list, see other instructions on wiki if you feel n
     * this is **optional**, you only have to include if you want to go USB (but of course.)
 * [MIDIUSB](https://www.arduino.cc/en/Reference/MIDIUSB)
   * adaptor + MIDI structured interface is in [development](https://github.com/marcosassis/gamepaduino/wiki/tests#new-tests-with-usb-midi)
-* _open examples_
+* _open examples._
 
 #### to get stuff working these are the main wiki pages:
 
 * everything you need to [interface N64 controllers](https://github.com/marcosassis/gamepaduino/wiki/N64)
 * everything you need to [interface SNES controllers](https://github.com/marcosassis/gamepaduino/wiki/SNES)
 
-but see also other wiki stuff on pages menu (on the right-up))
+but see also other wiki stuff on pages menu (on the right-up)).
 
-if you wonder why you're here because you don't have an USB enabled board, please see [these considerations](https://github.com/marcosassis/gamepaduino/wiki/dependencies#general)
+if you wonder why you're here because you don't have an USB enabled board, please see [these considerations](https://github.com/marcosassis/gamepaduino/wiki/dependencies#general).
 
 
 
@@ -49,11 +49,17 @@ but with some third party libraries† the game goes crazy!! as an example, if y
 this library, specially the physical interfaces, is also thanks to many references found online: I just re-wrote the codes (by following protocol descriptions/pseudo-code, other arduino codes and other sources), **some nice people did all the job of reverse engineering all these things.** and then come all this knowledge collectively build along many cycles of collaborations, code writings and re-writings, projects and tutorials spread along the web. thank you very much.
 
 
+```
+
+todo: take and include photos / nice media
+
+```
+
 
 
 ## `multiplayer` module/functionality
 
-`multiplayer` is turn on by default
+`multiplayer` is turn on by default.
 
 ##### how to **opt-out** `multiplayer` (and LinkedList dependency):
 
@@ -61,13 +67,21 @@ this library, specially the physical interfaces, is also thanks to many referenc
 
 it depends only on this external module:
 
-* **LinkedList**: LinkedList is included internally. see details below
+* **LinkedList**: see details below
 
 ### LinkedList
 
 for `multiplayer` functionality, you have to download&install [LinkedList](https://github.com/ivanseidel/LinkedList) and agree to **LinkedList**'s license [terms]((https://github.com/ivanseidel/LinkedList/blob/master/LICENSE.txt)), which is **MIT License**:
 
 > A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
+
+LinkedList file is included internally on `multiplayer` class, so just install it and use the concrete multiplayer classes provided with library ([adv] or do your own, for your gamepad). this library is super light and this data structured is just essential.
+
+```
+
+todo: include multiplayer photos
+
+```
 
 
 
@@ -89,7 +103,9 @@ each different gamepad model should have its concrete adaptor, so user can just 
 > Permissions of this copyleft license are conditioned on making available complete source code of licensed works and modifications under the same license or the GNU GPLv3. Copyright and license notices must be preserved. Contributors provide an express grant of patent rights. However, a larger work using the licensed work through interfaces provided by the licensed work may be distributed under different terms and without source code for the larger work.
 
 ```
+
 todo: include photo
+
 ```
 
 
