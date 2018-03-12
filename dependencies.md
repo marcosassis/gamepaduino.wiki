@@ -90,7 +90,7 @@ it depends only on this external module:
 
 ### LinkedList
 
-for `multiplayer` functionality, you have to download&install [LinkedList](https://github.com/ivanseidel/LinkedList) and agree to **LinkedList**'s license [terms]((https://github.com/ivanseidel/LinkedList/blob/master/LICENSE.txt)), which is **MIT License**:
+for `multiplayer` functionality, you have to download&install [LinkedList](https://github.com/ivanseidel/LinkedList) and agree to **LinkedList**'s license [terms](https://github.com/ivanseidel/LinkedList/blob/master/LICENSE.txt), which is **MIT License**:
 
 > A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
 
