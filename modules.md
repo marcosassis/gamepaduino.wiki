@@ -51,7 +51,7 @@ each dependency is described on it's respective module. this pages details licen
 
 * #### [turn your board into an USB HID gamepad/joystick](#gamepad_joystick_adapter-module)
   * `gamepad_joystick_adapter module`
-  * examples -> gamepad -> _[gamepad]__ usb_hid_*
+  * examples -> gamepad -> %%*_usb_hid_*%%
   * this is optional, you don't have to include this nor download ArduinoJoystickLibrary if you don't want/can't to go USB
   * **_depends_** on this nice **_external_** module: [ArduinoJoystickLibrary](#ArduinoJoystickLibrary)
     * see [supported boards](https://github.com/MHeironimus/ArduinoJoystickLibrary/wiki/Supported-Boards) of this library
