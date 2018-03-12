@@ -14,8 +14,6 @@ _this is just a download-link list, see other instructions on wiki if you feel n
 * [gamepad](https://github.com/marcosassis/gamepaduino)
   * = this library
     * funny stuff [out-of-the-box](https://github.com/marcosassis/gamepaduino/wiki/dependencies#to-get-stuff-working-these-are-the-main-wiki-pages)
-    * if you wonder why you're here because you don't have an USB enabled board, please see [these considerations](https://github.com/marcosassis/gamepaduino/wiki/dependencies#general).
-    * if you want to understand more in anyway `gamepad` library, please also refer to same considerations
 * [LinkedList](https://github.com/ivanseidel/LinkedList)
   * dependency for [functionality](https://github.com/marcosassis/gamepaduino/wiki/dependencies#multiplayer-modulefunctionality): `multiplayer`
     * this is **turn on by default**
@@ -37,6 +35,8 @@ _this is just a download-link list, see other instructions on wiki if you feel n
 
 but see also other wiki stuff on pages menu (on the right-up)).
 
+    * if you wonder why you're here because you don't have an USB enabled board, please see [these considerations](https://github.com/marcosassis/gamepaduino/wiki/dependencies#general).
+    * if you want to understand more in anyway `gamepad` library, please also refer to same considerations
 
 
 
