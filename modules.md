@@ -37,7 +37,7 @@ but see also other wiki stuff on pages menu (on the right-up)).
 
 > if you wonder why you're here because you don't have an USB enabled board, please see [these considerations](#general).
 > 
-> if you want to understand more in anyway `gamepad` library, please also refer to same considerations
+> if you want to understand more in anyway `gamepad` library, please also refer to this same link.
 
 
 
