@@ -56,10 +56,13 @@ so, specifically, right now **out-of-the-box** with-or-without USB:
   * you can even access `directional` interface (coherently) through `gamepad::get_dpad(uint8_t i=0)`
     * `SNES_gamepad`has 1 dpad
     * `N64_gamepad` has 2: Dpad(did=0) and Cpad(did=1)
+  * _soon_ `analog` interface (available on N64) will be generic
   
-soon specific examples about how to use these methods in loop, but you can see these respective files and hope it'll be really easy to understand how to query about button state or changing.
+_soon_ specific examples about how to use these methods in loop, but you can see these respective files and hope it'll be really easy to understand how to query about button state or changing.
 
-just create object and call `read()` on loop (this cold be almost a mantra in this library).
+> just create object and call `read()` on loop
+
+ (this is a mantra about this library).
 
 ### thanks
 
@@ -67,7 +70,7 @@ this library, specially the physical interfaces, is also thanks to many referenc
 
 #### if you're not feeling so noob
 
-† **and**: your own interface for `gamepad` library! if you're interested, please tell me, sure we can collaborate. the idea is that with a nice unique interface, it'll be easier and pleasanter to make other protocols, so to be used the same way.
+† **and**: how about your own interface for `gamepad` library!? if you're interested, please tell me, sure we can collaborate. the idea is that with a nice unique interface, it'll be easier and pleasanter to make other protocols, so to be used the same way.
 
 
 ```
