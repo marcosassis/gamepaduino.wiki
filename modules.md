@@ -21,6 +21,7 @@ each dependency is described on it's respective module. this pages details licen
           * _theoretically_ unlimited by `gamepad` library, in this sense
   * [`multiplayer` module/functionality](#multiplayer-modulefunctionality)
     * `multiplayer` dependencies: [LinkedList](#LinkedList)
+    * _max number of players is not limited by this, but by each specific protocol or module_
   * [`gamepad_joystick_adapter` module](#gamepad_joystick_adapter-module)
     * `gamepad_joystick` dependencies: [ArduinoJoystickLibrary](#arduinojoysticklibrary)
 
