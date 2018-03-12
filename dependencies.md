@@ -26,14 +26,16 @@ _this is just a download-link list, see other instructions on wiki if you feel n
   * adaptor + MIDI structured interface is in [development](https://github.com/marcosassis/gamepaduino/wiki/tests#new-tests-with-usb-midi)
 * _open examples._
 
+
+if you wonder why you're here because you don't have an USB enabled board, please see [these considerations](https://github.com/marcosassis/gamepaduino/wiki/dependencies#general).
+
+
 #### to get stuff working these are the main wiki pages:
 
 * everything you need to [interface N64 controllers](https://github.com/marcosassis/gamepaduino/wiki/N64)
 * everything you need to [interface SNES controllers](https://github.com/marcosassis/gamepaduino/wiki/SNES)
 
 but see also other wiki stuff on pages menu (on the right-up)).
-
-if you wonder why you're here because you don't have an USB enabled board, please see [these considerations](https://github.com/marcosassis/gamepaduino/wiki/dependencies#general).
 
 
 
