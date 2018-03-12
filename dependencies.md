@@ -13,6 +13,7 @@ _this is just a download-link list, see other instructions on wiki if you feel n
 
 * [gamepad](https://github.com/marcosassis/gamepaduino)
   * = this library
+    * [funny stuff out-of-the-box](https://github.com/marcosassis/gamepaduino/wiki/dependencies#to-get-stuff-working-these-are-the-main-wiki-pages)
 * [LinkedList](https://github.com/ivanseidel/LinkedList)
   * dependency for [functionality](https://github.com/marcosassis/gamepaduino/wiki/dependencies#multiplayer-modulefunctionality): `multiplayer`
     * this is **turn on by default**
