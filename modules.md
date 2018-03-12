@@ -12,7 +12,7 @@ each dependency is described on it's respective module. this pages details licen
   * **default turn on** module/dependency:
   
     * [`multiplayer` module/functionality](#multiplayer-modulefunctionality)
-      * **_depends_** on this [minimalist] **_external_** module: [LinkedList](#LinkedList)
+      * **_depends_** on this [minimalist] **_external_** module: [LinkedList](#linkedlist)
       * _max number of players is not limited by this, but by each specific protocol or module_
       * [easy to turn off](#how-to-opt-out-multiplayer-and-linkedlist-dependency)
 
