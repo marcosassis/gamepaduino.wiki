@@ -7,7 +7,7 @@ each dependency is described on it's respective module. this pages details licen
 
 ### full load, no sh*cheat
 
-_this is just a download-link list (followed by what you can do), see other instructions on wiki if you feel noob._
+_this is just a download-link list, see other instructions on wiki if you feel noob._
 
 #### download and install:
 
