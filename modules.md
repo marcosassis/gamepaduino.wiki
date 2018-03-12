@@ -9,8 +9,8 @@ each dependency is described on it's respective module. this pages details licen
 
   * _general dependencies: none_
   
-  * retro game controllers/`gamepad`'s interfaces implementations:
-    * [[N64|N64]]
+  * retro game controllers/`gamepad`s interfaces implementations:
+    * [[N64|N64]] `gamepad`s
       * `singleplayer and multiplayer N64 protocol implementation and interface`
       * **_requires_**: [[AVR running at 16MHz|N64#compatible-boards]]
       * **_pins available_**:
@@ -18,7 +18,7 @@ each dependency is described on it's respective module. this pages details licen
           * so, max number that 1 board can drive is 4 `N64_gamepad`'s, for now
             * > [tested 2 simultaneously]
           
-    * [[SNES|SNES]]
+    * [[SNES|SNES]] `gamepad`s
       * `singleplayer and multiplayer SNES protocol implementation and interface`
       * **_requires_**: arduino-compatible
       * **_pins available_**: any DIO
