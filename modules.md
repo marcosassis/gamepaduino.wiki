@@ -45,13 +45,13 @@ each dependency is described on it's respective module. this pages details licen
       * _theoretically_ unlimited by `gamepad` library, in this sense
 
       
-#### cool (new) output capabilities for your retro `gamepad`
+#### cool [new] output capabilities for your [retro] `gamepad`
 
-out-of-the-box adapters
+> out-of-the-box adapters
 
-#### [`gamepad_joystick_adapter` module](#gamepad_joystick_adapter-module)
+* #### [`gamepad_joystick_adapter` module](#gamepad_joystick_adapter-module)
 
-* **_depends_** on this nice **_external_** module: [ArduinoJoystickLibrary](#ArduinoJoystickLibrary)
+  * **_depends_** on this nice **_external_** module: [ArduinoJoystickLibrary](#ArduinoJoystickLibrary)
 
 
 
