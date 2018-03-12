@@ -7,6 +7,8 @@ each dependency is described on it's respective module. this pages details licen
 
 ### full load, no sh*cheat
 
+_this is just a list, see other instructions on wiki if you feel noob_
+
 download and install:
 
 * [gamepad](https://github.com/marcosassis/gamepaduino)
@@ -20,6 +22,12 @@ download and install:
   * this is **optional**, you only have to include if you want to go USB (but of course.)
 * _open examples_
 
+to get stuff working these are the main wiki pages:
+
+* everything you need to [interface N64 controllers](https://github.com/marcosassis/gamepaduino/wiki/N64)
+* everything you need to [interface SNES controllers](https://github.com/marcosassis/gamepaduino/wiki/SNES)
+
+but see also other wiki stuff on pages menu (on the right-up))
 
 
 
