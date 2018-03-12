@@ -49,7 +49,7 @@ each dependency is described on it's respective module. this pages details licen
 
 > out-of-the-box adapters
 
-* #### [`turn your board into an USB HID gamepad/joystick`](#gamepad_joystick_adapter-module)
+* #### [turn your board into an USB HID gamepad/joystick](#gamepad_joystick_adapter-module)
   * `gamepad_joystick_adapter module`
   * **_depends_** on this nice **_external_** module: [ArduinoJoystickLibrary](#ArduinoJoystickLibrary)
 
