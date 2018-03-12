@@ -31,7 +31,7 @@ each dependency is described on it's respective module. this pages details licen
         * _(one day we can generalize this for other registers)_
     * **`pro micro` board**:
       * arduino/DIO pins `{2,3,4,6}`
-        * so, max number that 1 board can drive is 4 `N64_gamepad`'s, for now
+        * so, max number that 1 pro micro can drive is 4 `N64_gamepad`'s, for now
           * > [tested 2 simultaneously]
     * **general `arduino` boards**:
       * arduino/DIO pins `{0,1,2,3,4,5,6,7}`
@@ -45,12 +45,12 @@ each dependency is described on it's respective module. this pages details licen
       * _theoretically_ unlimited by `gamepad` library, in this sense
 
       
-#### cool [new] `output` capabilities for your [retro] `gamepad`
+#### `cool [new] output capabilities for your [retro] gamepad`
 
 > out-of-the-box adapters
 
-* #### [`gamepad_joystick_adapter` module](#gamepad_joystick_adapter-module)
-
+* #### [`turn your board into an USB HID gamepad/joystick`](#gamepad_joystick_adapter-module)
+  * `gamepad_joystick_adapter module`
   * **_depends_** on this nice **_external_** module: [ArduinoJoystickLibrary](#ArduinoJoystickLibrary)
 
 
