@@ -16,7 +16,7 @@ download and install (unzip into arduino install directory /libraries):
 
 ## `wiki`
 
-* [`gamepad` library dependencies](https://github.com/marcosassis/gamepaduino/wiki/dependencies)
+* [`gamepad` library modules](https://github.com/marcosassis/gamepaduino/wiki/modules)
 * everything you need to [interface N64 controllers](https://github.com/marcosassis/gamepaduino/wiki/N64)
 * everything you need to [interface SNES controllers](https://github.com/marcosassis/gamepaduino/wiki/SNES)
 
