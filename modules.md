@@ -1,6 +1,6 @@
 # `gamepad` library modules and dependencies
 
-each dependency is described on it's respective module. this pages details license terms and lists everything needed to go [full load](https://github.com/marcosassis/gamepaduino/wiki/modules#full-load-no-shcheat).
+each dependency is described on it's respective module. this pages details license terms and lists everything needed to go [full load](#full-load-no-shcheat).
 
 
 
