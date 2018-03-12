@@ -7,7 +7,7 @@ each dependency is described on it's respective module. this pages details licen
 
 ### full load, no sh*cheat
 
-_this is just a list, see other instructions on wiki if you feel noob_
+_this is just a download-link list, see other instructions on wiki if you feel noob_
 
 download and install:
 
@@ -48,14 +48,13 @@ this library, specially the physical interfaces, is also thanks to many referenc
 
 `multiplayer` is turn on by default
 
+### **opt-out** `multiplayer` (and LinkedList dependency)
+
 to **opt-out** (turn off, don't compile neither include) `multiplayer` functionality _trough_ `gamepad` library you have to define `_GAMEPAD_SINGLEPLAYER` _before_ include `gamepad` files, as exampled in `*_gamepad_usb_single.h` files.
 
 it depends only on this external module:
 
-* **LinkedList**: see details below
-
-
-
+* **LinkedList**: LinkedList is included internally, do more nothing, just use `multiplayer` class. see details below
 
 ### LinkedList
 
@@ -70,12 +69,11 @@ for `multiplayer` functionality, you have to download&install [LinkedList](https
 
 this is **optional**, you don't have to include `gamepad_joystick_adapter.h`(that includes `Joystick.h`) nor download ArduinoJoystickLibrary if you don't want to go USB.
 
+each different gamepad model should have its concrete adaptor, so user can just plug their gamepad to their board and ready-to-play retro games on computer. see [N64](https://github.com/marcosassis/gamepaduino/wiki/N64#use-as-a-joystickgamepad-usb-hid-device-class) and [SNES](https://github.com/marcosassis/gamepaduino/wiki/SNES#use-as-a-joystickgamepad-usb-hid-device-class) examples (more to come / please contribute).
+
 `gamepad_joystick` template class is an _adaptor project pattern_ class created to allow use `gamepad` library's structured interface in conjunct with functionality provided by: 
 
-* **ArduinoJoystickLibrary**: see details below
-
-
-
+* **ArduinoJoystickLibrary**: library is included internally, do more nothing, just use this adaptor class or derivatives. see details below
 
 ### ArduinoJoystickLibrary
 
@@ -83,7 +81,9 @@ this is **optional**, you don't have to include `gamepad_joystick_adapter.h`(tha
 
 > Permissions of this copyleft license are conditioned on making available complete source code of licensed works and modifications under the same license or the GNU GPLv3. Copyright and license notices must be preserved. Contributors provide an express grant of patent rights. However, a larger work using the licensed work through interfaces provided by the licensed work may be distributed under different terms and without source code for the larger work.
 
-
+```
+todo: include photo
+```
 
 
 
