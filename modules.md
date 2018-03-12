@@ -8,11 +8,13 @@ each dependency is described on it's respective module. this pages details licen
 * [`gamepad` library](#general)
   * `general dependencies: none`
   * retro game controllers/`gamepad`'s interfaces implementations:
-    * [[N64|N64]] singleplayer and multiplayer N64 protocol implementation and interface
+    * [[N64|N64]]
+      * `singleplayer and multiplayer N64 protocol implementation and interface`
       * **_requires_**: [[AVR running at 16MHz|N64#compatible-boards]]
       * **_pins available_**: 2,3,4,6
         * so, max number that 1 board can drive is 4 `N64_gamepad`'s, for now
-    * [[SNES|SNES]] singleplayer and multiplayer SNES protocol implementation and interface
+    * [[SNES|SNES]]
+      * `singleplayer and multiplayer SNES protocol implementation and interface`
       * **_requires_**: arduino-compatible
       * **_pins available_**: any DIO
         * so, max number of players on 1 board is
