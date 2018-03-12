@@ -3,19 +3,23 @@
 each dependency is described on it's respective module. this pages details license terms and lists everything needed to go [full load](#full-load-no-shcheat).
 
 
+
+
 ## list of modules
+
 
 ### [`gamepad` library](#general)
 
-_general obligatory dependencies: none_
+> _general obligatory dependencies: none_
 
 #### default turn on:
 
 * #### [`multiplayer` module/functionality](#multiplayer-modulefunctionality)
   * very easy to turn [off](#how-to-opt-out-multiplayer-and-linkedlist-dependency)
   * **_depends_** on this [minimalist] **_external_** module: [LinkedList](#linkedlist)
-    *  _max number of players is not limited by this class, but by each specific protocol or module_
+  *  _max number of players is not limited by this class, but by each specific protocol and modules used_
 
+  
 #### retro game controllers/`gamepad`s interfaces implementations:
 
 * #### [[N64 controllers|N64]]
@@ -39,12 +43,19 @@ _general obligatory dependencies: none_
   * **_pins available_**: any DIO
     * so, max number of players on 1 board is
       * _theoretically_ unlimited by `gamepad` library, in this sense
-        
+
+      
+#### cool (new) output capabilities for your retro `gamepad`
+
+out-of-the-box adapters
+
 #### [`gamepad_joystick_adapter` module](#gamepad_joystick_adapter-module)
 
 * **_depends_** on this nice **_external_** module: [ArduinoJoystickLibrary](#ArduinoJoystickLibrary)
 
-  
+
+
+
 ```
 
 todo: UML models (or any other suggestion?)
@@ -52,9 +63,11 @@ todo: UML models (or any other suggestion?)
 ```
 
 
+
+
 ### full load, no sh*cheat
 
-_this is just a download-link list, see other instructions on wiki if you feel noob._
+> _this is just a download-link list, see other instructions on wiki if you feel noob._
 
 #### download and install:
 
