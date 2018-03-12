@@ -23,15 +23,15 @@ _this is just a download-link list, see other instructions on wiki if you feel n
     * an [adaptor](#gamepad_joystick_adapter-module) for this library is provided, so you can turn your `ATmega32U4` based board (such as `pro micro` or `leonardo`) into a **USB HID** device class gamepad/joystik (that's: **plug&play on any computer**)
     * this is **optional**, you only have to include if you want to go USB (but of course.)
 * [MIDIUSB](https://www.arduino.cc/en/Reference/MIDIUSB)
-  * adaptor + MIDI structured interface is in [development](https://github.com/marcosassis/gamepaduino/wiki/tests#new-tests-with-usb-midi)
+  * adaptor + MIDI structured interface is in [[development|tests#new-tests-with-usb-midi]]
 * _open examples._
 
 
 
 #### to get stuff working these are the main wiki pages:
 
-* everything you need to [interface N64 controllers](https://github.com/marcosassis/gamepaduino/wiki/N64)
-* everything you need to [interface SNES controllers](https://github.com/marcosassis/gamepaduino/wiki/SNES)
+* everything you need to [[interface N64 controllers|N64]]
+* everything you need to [[interface SNES controllers|SNES]]
 
 but see also other wiki stuff on pages menu (on the right-up)).
 
@@ -43,7 +43,7 @@ but see also other wiki stuff on pages menu (on the right-up)).
 
 ## general
 
-you have great functionality out-of-the-box with `gamepad` library bare-bones, such as **physical interfaces with oldschool gamepads** [for now we have nice working [N64](https://github.com/marcosassis/gamepaduino/wiki/N64) and [SNES](https://github.com/marcosassis/gamepaduino/wiki/SNES) controllers interfaces, both multiplayer].
+you have great functionality out-of-the-box with `gamepad` library bare-bones, such as **physical interfaces with oldschool gamepads** [for now we have nice working [[N64|N64]] and [[SNES|SNES]] controllers interfaces, both multiplayer].
 
 but with some third party libraries[†](#if-youre-not-feeling-so-noob) the game goes crazy!! as an example, if you install [ArduinoJoystickLibrary](#for-gamepad_joystick_adapter-module), you can open examples -> gamepad -> *_usb_multiplayer (N64 and SNES out-of-the box) and that is it. with very few lines of code, some wiring [no, please don't cut these precious relics] and an emulator, just that, and you'll probably have a great experience already. and most important: you can mod everything! **it's not another cheap industrial-closed product faded to obsolescence, it's a dynamic thing, a hardware that you can program (easily).**
 
@@ -117,7 +117,7 @@ todo: include multiplayer photos
 
 this is **optional**, you don't have to include `gamepad_joystick_adapter.h`(that includes `Joystick.h`) nor download ArduinoJoystickLibrary if you don't want to go USB.
 
-each different gamepad model should have its concrete adaptor, so user can just plug their gamepad to their board and ready-to-play retro games on computer. see [N64](https://github.com/marcosassis/gamepaduino/wiki/N64#use-as-a-joystickgamepad-usb-hid-device-class) and [SNES](https://github.com/marcosassis/gamepaduino/wiki/SNES#use-as-a-joystickgamepad-usb-hid-device-class) examples (more to come / please contribute).
+each different gamepad model should have its concrete adaptor, so user can just plug their gamepad to their board and ready-to-play retro games on computer. see [[N64|N64#use-as-a-joystickgamepad-usb-hid-device-class]] and [[SNES|SNES#use-as-a-joystickgamepad-usb-hid-device-class]] examples (more to come / please contribute).
 
 `gamepad_joystick` template class is an _adaptor project pattern_ class created to allow use `gamepad` library's structured interface in conjunct with functionality provided by: 
 
