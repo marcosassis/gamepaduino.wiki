@@ -36,6 +36,13 @@ each dependency is described on it's respective module. this pages details licen
 * [`gamepad_joystick_adapter` module](#gamepad_joystick_adapter-module)
   * **_depends_** on this nice **_external_** module: [ArduinoJoystickLibrary](#ArduinoJoystickLibrary)
 
+  
+```
+
+todo: UML models (or any other suggestion?)
+
+```
+
 
 ### full load, no sh*cheat
 
