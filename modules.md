@@ -20,7 +20,7 @@ each dependency is described on it's respective module. this pages details licen
   *  _max number of players is not limited by this class, but by each specific protocol and modules used_
 
   
-#### `retro game controllers/gamepads interfaces implementations`:
+#### `retro game controllers/gamepads interfaces implementations:`
 
 * #### [[N64 controllers|N64]]
   * `singleplayer and multiplayer N64 protocol implementation and interface`
@@ -45,7 +45,7 @@ each dependency is described on it's respective module. this pages details licen
         * _theoretically_ unlimited by `gamepad` library, in this sense
 
       
-#### `cool [new] output capabilities for your [retro] gamepad`
+#### `cool [new] output capabilities for your [retro] gamepad:`
 
 > out-of-the-box adapters
 
@@ -55,8 +55,9 @@ each dependency is described on it's respective module. this pages details licen
     * this is optional, you don't have to include this nor download ArduinoJoystickLibrary if you don't want/can't to go USB
     * **_depends_** on this nice **_external_** module: [ArduinoJoystickLibrary](#ArduinoJoystickLibrary)
       * see [supported boards](https://github.com/MHeironimus/ArduinoJoystickLibrary/wiki/Supported-Boards) of this library
-      * available `gamepad` IDs for `gamepad_joystick` objects (also `SNES_hid` and `N64_hid` include in this file):
-        * IDs: 1,2,3,4
+      * **available `gamepad` IDs**
+        * for `gamepad_joystick` objects (also `SNES_hid` and `N64_hid` include in this file):
+        * IDs: `{1,2,3,4}`
           * this turns on USB/HID IDs as `hidReportId=gamepadobj.id+2`
           * so if you're plugging different boards on same computer with same IDs, they'll conflict
 
