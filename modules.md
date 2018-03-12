@@ -20,11 +20,11 @@ each dependency is described on it's respective module. this pages details licen
 
   * [[N64 controllers|N64]]
     * `singleplayer and multiplayer N64 protocol implementation and interface`
+    * **_requires_**: [[AVR running at 16MHz|N64#compatible-boards]]
+    * **_pins available_**:
       * _[advanced]:_
         * any _usable_ pin mapped to ATmega's PD register          
           * (one day we can generalize this for other registers)
-    * **_requires_**: [[AVR running at 16MHz|N64#compatible-boards]]
-    * **_pins available_**:
       * **`pro micro` board**:
         * arduino/DIO pins `{2,3,4,6}`
           * so, max number that 1 board can drive is 4 `N64_gamepad`'s, for now
