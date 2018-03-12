@@ -12,7 +12,7 @@
 
 ### `[new]` tests with USB MIDI
 
-> this is HIGHLY experimental (although already show good results)
+> this is HIGHLY experimental (although already shows good results)
 >
 > refer to [this](https://github.com/FortySevenEffects/arduino_midi_library/issues/52#issuecomment-372116805) thread for more details/motivation
 
