@@ -3,6 +3,14 @@
 each dependency is described on it's respective module. this pages details license terms and lists everything needed to go [full load](#full-load-no-shcheat).
 
 
+## list of modules
+
+* [`gamepad` library](#general)
+  * controller `gamepad` interface implementation
+    * [[N64|N64]] singleplayer and multiplayer N64 protocol implementation and interface
+    * [[SNES|SNES]]  singleplayer and multiplayer N64 protocol implementation and interface
+* [`multiplayer` module/functionality](#multiplayer-modulefunctionality)
+* 
 
 
 ### full load, no sh*cheat
