@@ -8,7 +8,6 @@ each dependency is described on it's respective module. this pages details licen
 ### [`gamepad` library](#general)
 
 * _general obligatory dependencies: none_
-
 * #### default turn on:
 
   * #### [`multiplayer` module/functionality](#multiplayer-modulefunctionality)
