@@ -11,7 +11,6 @@ each dependency is described on it's respective module. this pages details licen
   * controller `gamepad` interface implementation
     * [[N64|N64]] singleplayer and multiplayer N64 protocol implementation and interface
       * _requires_: board with [[AVR running at 16MHz|N64#compatible-boards]]
-    * [[SNES|SNES]]  singleplayer and multiplayer N64 protocol implementation and interface
 * [`multiplayer` module/functionality](#multiplayer-modulefunctionality)
 * 
 
