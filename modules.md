@@ -8,6 +8,7 @@ each dependency is described on it's respective module. this pages details licen
 * [`gamepad` library](#general)
 
   * _general dependencies: none_
+
   * retro game controllers/`gamepad`'s interfaces implementations:
     * [[N64|N64]]
       * `singleplayer and multiplayer N64 protocol implementation and interface`
