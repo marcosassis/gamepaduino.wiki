@@ -24,10 +24,12 @@ each dependency is described on it's respective module. this pages details licen
     * **_pins available_**:
       * [advanced]:
         * any _usable_ pint mapped to ATmega's PD register
-      * **`pro micro` board**: arduino/DIO pins {2,3,4,6}
+      * **`pro micro` board**:
+        * arduino/DIO pins `{2,3,4,6}`
         * so, max number that 1 board can drive is 4 `N64_gamepad`'s, for now
           * > [tested 2 simultaneously]
-      * **general `arduino` boards**: arduino/DIO pins {0,1,2,3,4,5,6,7}
+      * **general `arduino` boards**:
+        * arduino/DIO pins `{0,1,2,3,4,5,6,7}`
         * in general arduino boards, digital pins 0..7 correspond to PD bits 0..7
         * so, max number that 1 board can drive is 4 `N64_gamepad`'s, for now
           * > [tested 2 simultaneously]
