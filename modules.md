@@ -8,7 +8,6 @@ each dependency is described on it's respective module. this pages details licen
 * [`gamepad` library](#general)
 
   * _general dependencies: none_
-
   * retro game controllers/`gamepad`'s interfaces implementations:
     * [[N64|N64]]
       * `singleplayer and multiplayer N64 protocol implementation and interface`
@@ -28,7 +27,7 @@ each dependency is described on it's respective module. this pages details licen
     * **_depends_** on this [minimalist] **_external_** module: [LinkedList](#LinkedList)
     * _max number of players is not limited by this, but by each specific protocol or module_
   * [`gamepad_joystick_adapter` module](#gamepad_joystick_adapter-module)
-    * `gamepad_joystick` dependencies: [ArduinoJoystickLibrary](#arduinojoysticklibrary)
+    * **_depends_** on this nice **_external_** module: [ArduinoJoystickLibrary](#ArduinoJoystickLibrary)
 
 
 ### full load, no sh*cheat
