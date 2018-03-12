@@ -13,14 +13,14 @@ _this is just a download-link list, see other instructions on wiki if you feel n
 
 * [gamepad](https://github.com/marcosassis/gamepaduino)
   * = this library
-    * funny stuff [out-of-the-box](https://github.com/marcosassis/gamepaduino/wiki/modules#to-get-stuff-working-these-are-the-main-wiki-pages)
+    * funny stuff [out-of-the-box](#to-get-stuff-working-these-are-the-main-wiki-pages)
 * [LinkedList](https://github.com/ivanseidel/LinkedList)
-  * dependency for [functionality](https://github.com/marcosassis/gamepaduino/wiki/modules#multiplayer-modulefunctionality): `multiplayer`
+  * dependency for [functionality](modules#multiplayer-modulefunctionality): `multiplayer`
     * this is **turn on by default**
-    * (see [details](https://github.com/marcosassis/gamepaduino/wiki/modules#how-to-opt-out-multiplayer-and-linkedlist-dependency) below on how to turn off this you you only have 1 gamepad)
+    * (see [details](#how-to-opt-out-multiplayer-and-linkedlist-dependency) below on how to turn off this you you only have 1 gamepad)
 * [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)
   * install this if you can go **USB**
-    * an [adaptor](https://github.com/marcosassis/gamepaduino/wiki/modules#gamepad_joystick_adapter-module) for this library is provided, so you can turn your `ATmega32U4` based board (such as `pro micro` or `leonardo`) into a **USB HID** device class gamepad/joystik (that's: **plug&play on any computer**)
+    * an [adaptor](#gamepad_joystick_adapter-module) for this library is provided, so you can turn your `ATmega32U4` based board (such as `pro micro` or `leonardo`) into a **USB HID** device class gamepad/joystik (that's: **plug&play on any computer**)
     * this is **optional**, you only have to include if you want to go USB (but of course.)
 * [MIDIUSB](https://www.arduino.cc/en/Reference/MIDIUSB)
   * adaptor + MIDI structured interface is in [development](https://github.com/marcosassis/gamepaduino/wiki/tests#new-tests-with-usb-midi)
@@ -35,7 +35,7 @@ _this is just a download-link list, see other instructions on wiki if you feel n
 
 but see also other wiki stuff on pages menu (on the right-up)).
 
-> if you wonder why you're here because you don't have an USB enabled board, please see [these considerations](https://github.com/marcosassis/gamepaduino/wiki/modules#general).
+> if you wonder why you're here because you don't have an USB enabled board, please see [these considerations](#general).
 > 
 > if you want to understand more in anyway `gamepad` library, please also refer to same considerations
 
@@ -45,7 +45,7 @@ but see also other wiki stuff on pages menu (on the right-up)).
 
 you have great functionality out-of-the-box with `gamepad` library bare-bones, such as **physical interfaces with oldschool gamepads** [for now we have nice working [N64](https://github.com/marcosassis/gamepaduino/wiki/N64) and [SNES](https://github.com/marcosassis/gamepaduino/wiki/SNES) controllers interfaces, both multiplayer].
 
-but with some third party libraries[†](https://github.com/marcosassis/gamepaduino/wiki/modules#if-youre-not-feeling-so-noob) the game goes crazy!! as an example, if you install [ArduinoJoystickLibrary](https://github.com/marcosassis/gamepaduino/wiki/modules#for-gamepad_joystick_adapter-module), you can open examples -> gamepad -> *_usb_multiplayer (N64 and SNES out-of-the box) and that is it. with very few lines of code, some wiring [no, please don't cut these precious relics] and an emulator, just that, and you'll probably have a great experience already. and most important: you can mod everything! **it's not another cheap industrial-closed product faded to obsolescence, it's a dynamic thing, a hardware that you can program (easily).**
+but with some third party libraries[†](#if-youre-not-feeling-so-noob) the game goes crazy!! as an example, if you install [ArduinoJoystickLibrary](#for-gamepad_joystick_adapter-module), you can open examples -> gamepad -> *_usb_multiplayer (N64 and SNES out-of-the box) and that is it. with very few lines of code, some wiring [no, please don't cut these precious relics] and an emulator, just that, and you'll probably have a great experience already. and most important: you can mod everything! **it's not another cheap industrial-closed product faded to obsolescence, it's a dynamic thing, a hardware that you can program (easily).**
 
 and this is cool and true not so only for USB enabled boards, since communication with gamepads doesn't require USB capabilities =] (you know, this kind of message is for noobs)
 
@@ -85,7 +85,7 @@ todo: take and include photos / nice media
 
 `multiplayer` is turn on by default.
 
-this is [how to turn out](https://github.com/marcosassis/gamepaduino/wiki/modules#how-to-opt-out-multiplayer-and-linkedlist-dependency) (really easy).
+this is [how to turn out](#how-to-opt-out-multiplayer-and-linkedlist-dependency) (really easy).
 
 it depends only on this external module:
 
@@ -161,4 +161,4 @@ some utils. you don't have to install these, since when you download library the
 //     without express or implied warranty.
 ```
 
-i emphatically recommend this book. 
+> i emphatically recommend this book. 
