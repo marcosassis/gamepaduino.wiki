@@ -82,9 +82,7 @@ todo: take and include photos / nice media
 
 `multiplayer` is turn on by default.
 
-##### how to **opt-out** `multiplayer` (and LinkedList dependency):
-
-* to **opt-out** (turn off, don't compile neither include) `multiplayer` functionality _throughout_ `gamepad` library you have to define `_GAMEPAD_SINGLEPLAYER` _before_ include `gamepad` files, as exampled in `*_gamepad_usb_single.h` files.
+this is [how to turn out](https://github.com/marcosassis/gamepaduino/wiki/dependencies#how-to-opt-out-multiplayer-and-linkedlist-dependency)
 
 it depends only on this external module:
 
@@ -97,6 +95,11 @@ for `multiplayer` functionality, you have to download&install [LinkedList](https
 > A short and simple permissive license with conditions only requiring preservation of copyright and license notices. Licensed works, modifications, and larger works may be distributed under different terms and without source code.
 
 LinkedList file is included internally on `multiplayer` class, so just install it and use the concrete multiplayer classes provided with library ([adv] or do your own, for your gamepad). this library is super light and this data structured is just essential.
+
+#### how to **opt-out** `multiplayer` (and LinkedList dependency):
+
+* to **opt-out** (turn off, don't compile neither include) `multiplayer` functionality _throughout_ `gamepad` library you have to define `_GAMEPAD_SINGLEPLAYER` _before_ include `gamepad` files, as exampled in `*_gamepad_usb_single.h` files.
+
 
 ```
 
