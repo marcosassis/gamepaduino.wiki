@@ -14,7 +14,7 @@ download and install:
 * [gamepad](https://github.com/marcosassis/gamepaduino)
   * = this library
 * [LinkedList](https://github.com/ivanseidel/LinkedList)
-  * dependency for ["module"](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-multiplayer-modulefunctionality): `multiplayer`
+  * dependency for [functionality](https://github.com/marcosassis/gamepaduino/wiki/dependencies#multiplayer-modulefunctionality): `multiplayer`
     * this functionality is **turn on by default**
     * (see [details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#how-to-opt-out-multiplayer-and-linkedlist-dependency) below on how to turn off this you you only have 1 gamepad)
 * [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)
