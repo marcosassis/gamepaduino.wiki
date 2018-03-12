@@ -44,19 +44,27 @@ you have great functionality out-of-the-box with `gamepad` library bare-bones, s
 
 but with some third party libraries† the game goes crazy!! as an example, if you install [ArduinoJoystickLibrary](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module), you can open examples -> gamepad -> *_usb_multiplayer (N64 and SNES out-of-the box) and that is it. with very few lines of code, some wiring [no, please don't cut these precious relics] and an emulator, just that, and you'll probably have a great experience already. and most important: you can mod everything! **it's not another cheap industrial-closed product faded to obsolescence, it's a dynamic thing, a hardware that you can program (easily).**
 
-and this is cool and true not so only for USB enabled boards, since communication with gamepads doesn't require USB capabilities =] (you know, this kind of message is specifically for noobs)
+and this is cool and true not so only for USB enabled boards, since communication with gamepads doesn't require USB capabilities =] (you know, this kind of message is for noobs)
 
 but _some_ of them may have its own requirements, [see for e.g.](https://github.com/marcosassis/gamepaduino/wiki/N64#compatible-boards).
 
 so, specifically, right now **out-of-the-box** with-or-without USB:
-* you can use the great `buttonset`, `gamepad`, `bit_gamepad` interfaces to access the state and information about your `N64_gamepad` and `SNES_gamepad` _(for now, hope to get more)_
+* you can use the great `buttonset`, `gamepad`, `bit_gamepad` interfaces to access the state and information about your `N64_gamepad` and `SNES_gamepad` _(for now)_
+  * you can even access `directional` interface (coherently) through `gamepad::get_dpad(uint8_t i=0)`
+    * SNES has 1 dpad
+    * and N64 2: Dpad(did=0) and Cpad(did=1)
+  
+soon specific examples about how to use these methods in loop, but you can see these respective files and hope it'll be really easy to understand how to query about button state or changing.
 
+just create object and call `read()` on loop (this cold be almost a mantra in this library).
 
+### thanks
 
 this library, specially the physical interfaces, is also thanks to many references found online: I just re-wrote the codes (by following protocol descriptions/pseudo-code, other arduino codes and other sources), **some nice people did all the job of reverse engineering all these things.** and then come all this knowledge collectively build along many cycles of collaborations, code writings and re-writings, projects and tutorials spread along the web. thank you very much.
 
-† (and your own interface for `gamepad` library! if you're interested, please tell me, sure we can collaborate. the idea is that with a nice unique interface, it'll be easier and pleasanter to make other protocols, so to be used the same way.)
+#### if you're not feeling so noob
 
+† **and**: your own interface for `gamepad` library! if you're interested, please tell me, sure we can collaborate. the idea is that with a nice unique interface, it'll be easier and pleasanter to make other protocols, so to be used the same way.
 
 
 ```
