@@ -13,7 +13,9 @@ each dependency is described on it's respective module. this pages details licen
       * **_requires_**: [[AVR running at 16MHz|N64#compatible-boards]]
       * **_pins available_**:
         * **`pro micro` board**: arduino/DIO pins {2,3,4,6}
-        * so, max number that 1 board can drive is 4 `N64_gamepad`'s, for now
+          * so, max number that 1 board can drive is 4 `N64_gamepad`'s, for now
+            * > [tested 2 simultaneously]
+          
     * [[SNES|SNES]]
       * `singleplayer and multiplayer SNES protocol implementation and interface`
       * **_requires_**: arduino-compatible
