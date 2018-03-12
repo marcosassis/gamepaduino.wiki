@@ -20,7 +20,7 @@ each dependency is described on it's respective module. this pages details licen
   *  _max number of players is not limited by this class, but by each specific protocol and modules used_
 
   
-#### retro game controllers/`gamepad`s `interfaces implementations`:
+#### `retro game controllers/gamepads interfaces implementations`:
 
 * #### [[N64 controllers|N64]]
   * `singleplayer and multiplayer N64 protocol implementation and interface`
