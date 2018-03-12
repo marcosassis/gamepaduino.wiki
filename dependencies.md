@@ -82,7 +82,7 @@ todo: take and include photos / nice media
 
 `multiplayer` is turn on by default.
 
-this is [how to turn out](https://github.com/marcosassis/gamepaduino/wiki/dependencies#how-to-opt-out-multiplayer-and-linkedlist-dependency)
+this is [how to turn out](https://github.com/marcosassis/gamepaduino/wiki/dependencies#how-to-opt-out-multiplayer-and-linkedlist-dependency) (really easy).
 
 it depends only on this external module:
 
