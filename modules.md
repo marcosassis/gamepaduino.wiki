@@ -9,7 +9,7 @@ each dependency is described on it's respective module. this pages details licen
 
   * _general dependencies: none_
   * retro game controllers/`gamepad`'s interfaces implementations:
-  * [[N64|N64]]
+    * [[N64|N64]]
       * `singleplayer and multiplayer N64 protocol implementation and interface`
       * **_requires_**: [[AVR running at 16MHz|N64#compatible-boards]]
       * **_pins available_**:
