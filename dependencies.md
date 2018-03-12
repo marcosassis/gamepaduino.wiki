@@ -15,11 +15,14 @@ download and install:
   * = this library
 * [LinkedList](https://github.com/ivanseidel/LinkedList)
   * dependency for [functionality](https://github.com/marcosassis/gamepaduino/wiki/dependencies#multiplayer-modulefunctionality): `multiplayer`
-    * this functionality is **turn on by default**
+    * this is **turn on by default**
     * (see [details](https://github.com/marcosassis/gamepaduino/wiki/dependencies#how-to-opt-out-multiplayer-and-linkedlist-dependency) below on how to turn off this you you only have 1 gamepad)
 * [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)
-  * -> an [adaptor](https://github.com/marcosassis/gamepaduino/wiki/dependencies#for-gamepad_joystick_adapter-module) for this library is provided, so you can turn your `ATmega32U4` based board (such as `pro micro` or `leonardo`) into a **USB HID** device class gamepad/joystik (that's: **plug&play on any computer**)
-  * this is **optional**, you only have to include if you want to go USB (but of course.)
+  * install this if you can go **USB**
+    * an [adaptor](https://github.com/marcosassis/gamepaduino/wiki/dependencies#gamepad_joystick_adapter-module) for this library is provided, so you can turn your `ATmega32U4` based board (such as `pro micro` or `leonardo`) into a **USB HID** device class gamepad/joystik (that's: **plug&play on any computer**)
+    * this is **optional**, you only have to include if you want to go USB (but of course.)
+* [MIDIUSB](https://www.arduino.cc/en/Reference/MIDIUSB)
+  * adaptor + MIDI structured interface is in [development](https://github.com/marcosassis/gamepaduino/wiki/tests#new-tests-with-usb-midi)
 * _open examples_
 
 to get stuff working these are the main wiki pages:
