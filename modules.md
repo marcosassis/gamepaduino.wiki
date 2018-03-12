@@ -5,20 +5,20 @@ each dependency is described on it's respective module. this pages details licen
 
 ## list of modules
 
-* ### [`gamepad` library](#general)
+### [`gamepad` library](#general)
 
-  * _general obligatory dependencies: none_
-  
-  * **default turn on** module/dependency:
-  
-    * #### [`multiplayer` module/functionality](#multiplayer-modulefunctionality)
-      * _very easy to turn [off](#how-to-opt-out-multiplayer-and-linkedlist-dependency)_
-      * **_depends_** on this [minimalist] **_external_** module: [LinkedList](#linkedlist)
-        *  _max number of players is not limited by this class, but by each specific protocol or module_
+* _general obligatory dependencies: none_
 
-* ### retro game controllers/`gamepad`s interfaces implementations:
+* #### **default turn on** module/dependency:
 
-  * [[N64 controllers|N64]]
+  * #### [`multiplayer` module/functionality](#multiplayer-modulefunctionality)
+    * _very easy to turn [off](#how-to-opt-out-multiplayer-and-linkedlist-dependency)_
+    * **_depends_** on this [minimalist] **_external_** module: [LinkedList](#linkedlist)
+      *  _max number of players is not limited by this class, but by each specific protocol or module_
+
+* #### retro game controllers/`gamepad`s interfaces implementations:
+
+  * ##### [[N64 controllers|N64]]
     * `singleplayer and multiplayer N64 protocol implementation and interface`
     * **_requires_**: [[AVR running at 16MHz|N64#compatible-boards]]
     * **_pins available_**:
@@ -33,7 +33,7 @@ each dependency is described on it's respective module. this pages details licen
         * arduino/DIO pins `{0,1,2,3,4,5,6,7}`
           * in general arduino boards, digital pins 0..7 correspond to PD bits 0..7
       
-  * [[SNES controllers|SNES]]
+  * ##### [[SNES controllers|SNES]]
     * `singleplayer and multiplayer SNES protocol implementation and interface`
     * **_requires_**: arduino-compatible
     * **_pins available_**: any DIO
