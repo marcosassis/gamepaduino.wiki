@@ -35,9 +35,10 @@ _this is just a download-link list, see other instructions on wiki if you feel n
 
 but see also other wiki stuff on pages menu (on the right-up)).
 
-> if you wonder why you're here because you don't have an USB enabled board, please see [these considerations](#general).
+> if you are wondering now _why am i here?_ here because you don't have an USB enabled board (or you have, anyway),
+> please see [these considerations](#general).
 > 
-> if you want to understand more in anyway `gamepad` library, please also refer to this same link.
+> if you want to understand more in anyway `gamepad` library, please also refer to these same considerations.
 
 
 
