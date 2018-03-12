@@ -35,8 +35,9 @@ _this is just a download-link list, see other instructions on wiki if you feel n
 
 but see also other wiki stuff on pages menu (on the right-up)).
 
-    * if you wonder why you're here because you don't have an USB enabled board, please see [these considerations](https://github.com/marcosassis/gamepaduino/wiki/dependencies#general).
-    * if you want to understand more in anyway `gamepad` library, please also refer to same considerations
+> if you wonder why you're here because you don't have an USB enabled board, please see [these considerations](https://github.com/marcosassis/gamepaduino/wiki/dependencies#general).
+> 
+> if you want to understand more in anyway `gamepad` library, please also refer to same considerations
 
 
 
