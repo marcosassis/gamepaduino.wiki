@@ -54,8 +54,8 @@ but _some_ of them may have its own requirements, [see for e.g.](https://github.
 so, specifically, right now **out-of-the-box** with-or-without USB:
 * you can use the great `buttonset`, `gamepad`, `bit_gamepad` interfaces to access the state and information about your `N64_gamepad` and `SNES_gamepad` _(for now)_
   * you can even access `directional` interface (coherently) through `gamepad::get_dpad(uint8_t i=0)`
-    * SNES has 1 dpad
-    * and N64 2: Dpad(did=0) and Cpad(did=1)
+    * `SNES_gamepad`has 1 dpad
+    * `N64_gamepad` has 2: Dpad(did=0) and Cpad(did=1)
   
 soon specific examples about how to use these methods in loop, but you can see these respective files and hope it'll be really easy to understand how to query about button state or changing.
 
