@@ -134,7 +134,7 @@ so, specifically, right now **out-of-the-box** with-or-without USB:
     * `N64_gamepad` has 2: Dpad(did=0) and Cpad(did=1)
   * _soon_ `analog` interface (available on N64) will be generic
   
-_soon_ specific examples about how to use these methods in loop, but you can see these respective files and hope it'll be really easy to understand how to query about button state or changing.
+~~_soon_~~(hey, it's in progress, look at `*_loop_printer` examples for how to print your (any) controller on loop and begin to familiarize yourself with `gamepad` library) specific examples about how to use these methods in loop, but you can see these respective files and hope it'll be really easy to understand how to query about button state or changing.
 
 > just create object and call `read()` on loop
 
