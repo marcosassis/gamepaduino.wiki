@@ -141,7 +141,7 @@ so, specifically, _right now_ **out-of-the-box** with-or-without USB:
 
 ~~_soon_~~ [todo more] specific examples about how to use these methods in loop, but you can see these respective files and hope **it'll be really easy to understand how to query about button state or changing**. _(hey, it's in progress, _look at `*_loop_printer` examples_ for how to print your (any) controller on loop and begin to familiarize yourself with _`gamepad` library_)_
 
-_there's also a [[totally experimental|tests#new-tests-with-usb-midi]] USB MIDI output/interface (also as an out-of-the-box controller->MIDI commands adapter for both [multiplayer] SNES and N64(this one with pitch-bend...) `gamepad`s) going on. i'm calling this kind of thing `x-area` now, be warned, it's **absurdly cool** but work in progress_
+_there's also a [[totally experimental|tests#new-tests-with-usb-midi]] USB MIDI output/interface (also as an `out-of-the-box controller->MIDI commands` `adapter` for both [multiplayer] SNES and N64(this one with pitch-bend...) `gamepad`s) going on. i'm calling this kind of thing `x-area` now, be warned, it's **absurdly cool** but work in progress_
 
 
 ### thanks
