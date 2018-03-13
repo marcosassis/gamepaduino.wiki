@@ -127,18 +127,22 @@ and this is cool and true not so only for USB enabled boards, since communicatio
 
 (but _some_ of them may have its own requirements, [[see for e.g.|N64#compatible-boards]].)
 
-so, specifically, right now **out-of-the-box** with-or-without USB:
-* you can use the great `buttonset`, `gamepad`, `bit_gamepad` interfaces to access the state and information about your `N64_gamepad` and `SNES_gamepad` _(for now)_
+so, specifically, _right now_ **out-of-the-box** with-or-without USB:
+* you can use the great `buttonset`, `gamepad`, `bit_gamepad` interfaces to access the state and information about your `N64_gamepad` and `SNES_gamepad`
   * you can even access `directional` interface (coherently) through `gamepad::get_dpad(uint8_t i=0)`
     * `SNES_gamepad`has 1 dpad
     * `N64_gamepad` has 2: Dpad(did=0) and Cpad(did=1)
   * _soon_ `analog` interface (available on N64) will be generic
   
-~~_soon_~~ [todo more] specific examples about how to use these methods in loop, but you can see these respective files and hope **it'll be really easy to understand how to query about button state or changing**. _(hey, it's in progress, _look at `*_loop_printer` examples_ for how to print your (any) controller on loop and begin to familiarize yourself with _`gamepad` library_)_
 
 > just create object and call `read()` on loop
+>
+>> (this is a mantra about this library.)
 
- (this is a mantra about this library).
+~~_soon_~~ [todo more] specific examples about how to use these methods in loop, but you can see these respective files and hope **it'll be really easy to understand how to query about button state or changing**. _(hey, it's in progress, _look at `*_loop_printer` examples_ for how to print your (any) controller on loop and begin to familiarize yourself with _`gamepad` library_)_
+
+_ there's also a [[totally experimental|tests#new-tests-with-usb-midi]] USB MIDI output (also as an out-of-the-box controller->MIDI commands adapter for both SNES and N64(with pitch-bend...) `gamepad`s) going on. i'm calling this kind of thing `x-area` now, be warned, it's **absurdly cool** but work in progress. _
+
 
 ### thanks
 
