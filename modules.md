@@ -20,7 +20,7 @@ todo: insert picture
 
 #### default turn on:
 
-* #### [`multiplayer` module/functionality](#multiplayer-modulefunctionality)
+* #### [`multiplayer` functionality](#multiplayer-modulefunctionality)
   * very easy to turn [off](#how-to-opt-out-multiplayer-and-linkedlist-dependency)
   * **_depends_** on this [minimalist] **_external_** module: [LinkedList](#linkedlist)
   *  _max number of players is not limited by this class, but by each specific protocol and modules used_
