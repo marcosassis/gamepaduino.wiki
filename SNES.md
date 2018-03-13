@@ -40,7 +40,7 @@ just set buttons by pressing it
 
 for `SNES_gamepad` class/interface, theoretically, _any arduino compatible board should do_. we use only arduino encapsulated simple commands and the protocol is not costly (see [this](https://github.com/marcosassis/gamepaduino/wiki/SNES#highly-optimized-snes_multiplayer-class) for remarks about SNES multiplayer implementation).
 
-↑ this is for this `SNES_gamepad` [[general use|modules#general]] class / interface / protocol implementation. you always can `read()` then get any `gamepad` inputs states (_or only changes_), and then decide what to do in loop (refer to this link for details). _(~~todo:~~ create [more] and link specific examples about this non OO way to use this library. but **it's already easy**, just refer to this link.)_   (hey, it's in progress, _look at `*_loop_printer` examples_ for how to print your (any) controller on loop and begin to familiarize yourself with `gamepad` library)
+↑ this is for this `SNES_gamepad` [[general use|modules#general]] class / interface / protocol implementation. you always can `read()` then get any `gamepad` inputs states (_or only changes_), and then decide what to do in loop (refer to this link for details). _(~~todo:~~ create [more] and link specific examples about this non OO way to use this library. but **it's already easy**, just refer to this link.)_ take a look at `*_loop_printer` examples for how to print your (any) controller on loop and begin to familiarize yourself with `gamepad` library.
 
 for my [ArduinoJoystickLibrary interface](https://github.com/marcosassis/gamepaduino/wiki/SNES#use-as-a-joystickgamepad-usb-hid-device-class) see [supported boards](https://github.com/MHeironimus/ArduinoJoystickLibrary/wiki/Supported-Boards) of this library
 
