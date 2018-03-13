@@ -26,7 +26,7 @@ todo: insert picture
   *  _max number of players is not limited by this class, but by each specific protocol and modules used_
 
   
-#### `retro game controllers/gamepads interfaces implementations:`
+#### `retro game controllers/gamepads interfaces implementations`
 
 * #### [[N64 controllers|N64]]
   * `singleplayer and multiplayer N64 protocol implementation and interface`
@@ -51,7 +51,7 @@ todo: insert picture
         * _theoretically_ unlimited by `gamepad` library, in this sense
 
       
-#### `cool [new] output capabilities for your [retro] gamepad:`
+#### `cool [new] output capabilities for your [retro] gamepads`
 
 > out-of-the-box adapters
 
