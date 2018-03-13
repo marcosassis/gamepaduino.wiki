@@ -11,7 +11,7 @@ interfaces for retro/oldschool gamepads
 
 ## `go`
 
-download and install (git or unzip into arduino libraries folder):
+download and install (unzip or clone into arduino libraries folder):
 [`gamepad`](https://github.com/marcosassis/gamepaduino)
 
 ## `wiki`
