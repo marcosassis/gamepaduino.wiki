@@ -216,32 +216,4 @@ each different gamepad model should have its concrete adaptor, so user can just 
 
 todo: include photo
 
-```
-
-
-
-## files redistributed in library
-
-some utils. you don't have to install these, since when you download library they are already included in subfolders. but you have to agree to terms.
-
-### Loki
-
-* Loki's minimalist `STATIC_CHECK` is helpful with some template classes that deals with static allocated resources
-* _(maybe also other files, i will list here)_
-
-```
-// The Loki Library
-// Copyright (c) 2001 by Andrei Alexandrescu
-// This code accompanies the book:
-// Alexandrescu, Andrei. "Modern C++ Design: Generic Programming and Design 
-//     Patterns Applied". Copyright (c) 2001. Addison-Wesley.
-// Permission to use, copy, modify, distribute and sell this software for any 
-//     purpose is hereby granted without fee, provided that the above copyright 
-//     notice appear in all copies and that both that copyright notice and this 
-//     permission notice appear in supporting documentation.
-// The author or Addison-Wesley Longman make no representations about the 
-//     suitability of this software for any purpose. It is provided "as is" 
-//     without express or implied warranty.
-```
-
-> i emphatically recommend this book. 
+``` 
