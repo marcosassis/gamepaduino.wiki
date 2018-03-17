@@ -21,7 +21,7 @@ _(some titles are also links. please inform me if something is broken on wiki)_
 
 * #### [`multiplayer` functionality](#multiplayer-modulefunctionality)
   * examples -> gamepad -> *_multiplayer
-  * very easy to turn [off](#how-to-opt-out-multiplayer-and-linkedlist-dependency)
+  * very easy to turn [off](#how-to-opt-out-multiplayer-and-linkedlist-dependency) (see examples with *_singleplayer)
   * **_depends_** on this [minimalist] **_external_** module: [LinkedList](#linkedlist)
   *  _max number of players is not limited by this class, but by each specific protocol and modules used_
 
