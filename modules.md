@@ -9,11 +9,9 @@ todo: insert picture
 
 ```
 
-
+_(some titles are also links. please inform me if something is broken on wiki)_
 
 ## list of modules
-
-_(titles are also links. please inform me if something is broken on wiki)_
 
 ### [`gamepad` library](#general)
 
