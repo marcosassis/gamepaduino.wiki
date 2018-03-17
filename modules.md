@@ -88,7 +88,7 @@ todo: UML models (or any other suggestion?)
 
 * [gamepad](https://github.com/marcosassis/gamepaduino)
   * = this library
-    * funny stuff [out-of-the-box](#to-get-stuff-working-these-are-the-main-wiki-pages)
+    * funny stuff [out-of-the-box](##put-all-stuff-working)
 * [LinkedList](https://github.com/ivanseidel/LinkedList)
   * dependency for [functionality](modules#multiplayer-modulefunctionality): `multiplayer`
     * this is **turn on by default**
