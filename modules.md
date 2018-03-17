@@ -21,6 +21,7 @@ todo: insert picture
 #### default turn on:
 
 * #### [`multiplayer` functionality](#multiplayer-modulefunctionality)
+  * examples -> gamepad -> _with_ multiplayer
   * very easy to turn [off](#how-to-opt-out-multiplayer-and-linkedlist-dependency)
   * **_depends_** on this [minimalist] **_external_** module: [LinkedList](#linkedlist)
   *  _max number of players is not limited by this class, but by each specific protocol and modules used_
@@ -29,6 +30,7 @@ todo: insert picture
 #### `retro game controllers/gamepads interfaces implementations`
 
 * #### [[N64 controllers|N64]]
+  * examples -> gamepad -> N64_*
   * `singleplayer and multiplayer N64 protocol implementation and interface`
     * **_requires_**: [[AVR running at 16MHz|N64#compatible-boards]]
     * **_pins available_**:
@@ -44,6 +46,7 @@ todo: insert picture
           * in general arduino boards, digital pins 0..7 correspond to PD bits 0..7
     
 * #### [[SNES controllers|SNES]]
+  * examples -> gamepad -> SNES_*
   * `singleplayer and multiplayer SNES protocol implementation and interface`
     * **_requires_**: arduino-compatible
     * **_pins available_**: any DIO
