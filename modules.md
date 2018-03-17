@@ -26,48 +26,48 @@ _(some titles are also links. please inform me if something is broken on wiki)_
   * **_depends_** on this [minimalist] **_external_** module: [LinkedList](#linkedlist)
   *  _max number of players is not limited by this class, but by each specific protocol and modules used_
 
-  
-#### `retro game controllers/gamepads interfaces implementations`
-
-* #### [[N64 controllers|N64]]
-  * examples -> gamepad -> N64_*
-  * `singleplayer and multiplayer N64 protocol implementation and interface`
-    * **_requires_**: [[AVR running at 16MHz|N64#compatible-boards]]
-    * **_pins available_**:
-      * _[advanced]:_
-        * any _usable_ pin mapped to ATmega's PD register          
-          * _(one day we can generalize this for other registers)_
-      * **`pro micro` board**:
-        * arduino/DIO pins `{2,3,4,6}`
-          * so, max number that 1 pro micro can drive is 4 `N64_gamepad`'s, for now
-            * > [tested 2 simultaneously]
-      * **general `arduino` boards**:
-        * arduino/DIO pins `{0,1,2,3,4,5,6,7}`
-          * in general arduino boards, digital pins 0..7 correspond to PD bits 0..7
     
-* #### [[SNES controllers|SNES]]
-  * examples -> gamepad -> SNES_*
-  * `singleplayer and multiplayer SNES protocol implementation and interface`
-    * **_requires_**: arduino-compatible
-    * **_pins available_**: any DIO
-      * so, max number of players on 1 board is _theoretically_ unlimited by `gamepad` library, in this sense
+* #### `retro game controllers/gamepads interfaces implementations`
 
+  * #### [[N64 controllers|N64]]
+    * examples -> gamepad -> N64_*
+    * `singleplayer and multiplayer N64 protocol implementation and interface`
+      * **_requires_**: [[AVR running at 16MHz|N64#compatible-boards]]
+      * **_pins available_**:
+        * _[advanced]:_
+          * any _usable_ pin mapped to ATmega's PD register          
+            * _(one day we can generalize this for other registers)_
+        * **`pro micro` board**:
+          * arduino/DIO pins `{2,3,4,6}`
+            * so, max number that 1 pro micro can drive is 4 `N64_gamepad`'s, for now
+              * > [tested 2 simultaneously]
+        * **general `arduino` boards**:
+          * arduino/DIO pins `{0,1,2,3,4,5,6,7}`
+            * in general arduino boards, digital pins 0..7 correspond to PD bits 0..7
       
-#### `cool [new] output capabilities for your [retro] gamepads`
+  * #### [[SNES controllers|SNES]]
+    * examples -> gamepad -> SNES_*
+    * `singleplayer and multiplayer SNES protocol implementation and interface`
+      * **_requires_**: arduino-compatible
+      * **_pins available_**: any DIO
+        * so, max number of players on 1 board is _theoretically_ unlimited by `gamepad` library, in this sense
 
-> out-of-the-box adapters
+        
+* #### `cool [new] output capabilities for your [retro] gamepads`
 
-* #### [turn your board into an USB HID gamepad/joystick](#gamepad_joystick_adapter-module)
-  * `gamepad_joystick_adapter module`
-    * examples -> gamepad -> _with_ *_usb_hid
-    * this is optional, you don't have to include this nor download ArduinoJoystickLibrary if you don't want/can't to go USB
-    * **_depends_** on this nice **_external_** module: [ArduinoJoystickLibrary](#ArduinoJoystickLibrary)
-      * see [supported boards](https://github.com/MHeironimus/ArduinoJoystickLibrary/wiki/Supported-Boards) of this library
-      * **available `gamepad` IDs**
-        * for `gamepad_joystick` objects (also `SNES_hid` and `N64_hid` include in this file):
-        * IDs: `{1,2,3,4}`
-          * this turns on USB/HID IDs as `hidReportId=gamepadobj.id+2`
-          * so if you're plugging different boards on same computer with same IDs, they'll conflict
+  > out-of-the-box adapters
+
+  * #### [turn your board into an USB HID gamepad/joystick](#gamepad_joystick_adapter-module)
+    * `gamepad_joystick_adapter module`
+      * examples -> gamepad -> _with_ *_usb_hid
+      * this is optional, you don't have to include this nor download ArduinoJoystickLibrary if you don't want/can't to go USB
+      * **_depends_** on this nice **_external_** module: [ArduinoJoystickLibrary](#ArduinoJoystickLibrary)
+        * see [supported boards](https://github.com/MHeironimus/ArduinoJoystickLibrary/wiki/Supported-Boards) of this library
+        * **available `gamepad` IDs**
+          * for `gamepad_joystick` objects (also `SNES_hid` and `N64_hid` include in this file):
+          * IDs: `{1,2,3,4}`
+            * this turns on USB/HID IDs as `hidReportId=gamepadobj.id+2`
+            * so if you're plugging different boards on same computer with same IDs, they'll conflict
 
 
 
