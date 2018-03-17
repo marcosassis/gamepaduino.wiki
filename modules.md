@@ -94,7 +94,8 @@ todo: UML models (or any other suggestion?)
     * this is **turn on by default**
     * (see [details](#how-to-opt-out-multiplayer-and-linkedlist-dependency) below on how to turn off this you you only have 1 gamepad)
 * [ArduinoJoystickLibrary](https://github.com/MHeironimus/ArduinoJoystickLibrary)
-  * install this if you can go **USB**
+  * dependency for [module](#gamepad_joystick_adapter-module): `gamepad_joystick_adapter`
+  * install this if your chip is **USB** enabled
     * an [adaptor](#gamepad_joystick_adapter-module) for this library is provided, so you can turn your `ATmega32U4` based board (such as `pro micro` or `leonardo`) into a **USB HID** device class gamepad/joystik (that's: **plug&play on any computer**)
     * this is **optional**, you only have to include if you want to go USB (but of course.)
 * [MIDIUSB](https://www.arduino.cc/en/Reference/MIDIUSB)
