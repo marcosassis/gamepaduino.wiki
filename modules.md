@@ -13,6 +13,7 @@ todo: insert picture
 
 ## list of modules
 
+> (titles are also links. please inform me if something is broken on wiki)
 
 ### [`gamepad` library](#general)
 
