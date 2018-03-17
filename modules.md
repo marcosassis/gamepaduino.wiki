@@ -21,7 +21,7 @@ todo: insert picture
 #### default turn on:
 
 * #### [`multiplayer` functionality](#multiplayer-modulefunctionality)
-  * examples -> gamepad -> _with_ multiplayer
+  * examples -> gamepad -> *_multiplayer
   * very easy to turn [off](#how-to-opt-out-multiplayer-and-linkedlist-dependency)
   * **_depends_** on this [minimalist] **_external_** module: [LinkedList](#linkedlist)
   *  _max number of players is not limited by this class, but by each specific protocol and modules used_
@@ -60,7 +60,7 @@ todo: insert picture
 
 * #### [turn your board into an USB HID gamepad/joystick](#gamepad_joystick_adapter-module)
   * `gamepad_joystick_adapter module`
-    * examples -> gamepad -> _with_ usb_hid
+    * examples -> gamepad -> _with_ *_usb_hid
     * this is optional, you don't have to include this nor download ArduinoJoystickLibrary if you don't want/can't to go USB
     * **_depends_** on this nice **_external_** module: [ArduinoJoystickLibrary](#ArduinoJoystickLibrary)
       * see [supported boards](https://github.com/MHeironimus/ArduinoJoystickLibrary/wiki/Supported-Boards) of this library
