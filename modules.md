@@ -50,8 +50,7 @@ todo: insert picture
   * `singleplayer and multiplayer SNES protocol implementation and interface`
     * **_requires_**: arduino-compatible
     * **_pins available_**: any DIO
-      * so, max number of players on 1 board is
-        * _theoretically_ unlimited by `gamepad` library, in this sense
+      * so, max number of players on 1 board is _theoretically_ unlimited by `gamepad` library, in this sense
 
       
 #### `cool [new] output capabilities for your [retro] gamepads`
