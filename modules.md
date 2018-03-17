@@ -104,7 +104,9 @@ todo: UML models (or any other suggestion?)
 
 
 
-#### to get stuff working these are the main wiki pages:
+#### put all stuff working
+
+these are the main wiki pages:
 
 * everything you need to [[interface N64 controllers|N64]]
 * everything you need to [[interface SNES controllers|SNES]]
