@@ -64,6 +64,9 @@ _work in progress_
   * [SEND AND RECEIVE MIDI WITH ARDUINO](http://www.instructables.com/id/Send-and-Receive-MIDI-with-Arduino/)
   * [How to Make a MIDI Controller with an Arduino](https://www.makeuseof.com/tag/make-midi-controller-arduino/)
   * [BUILDING A BASIC MIDI CONTROLLER PART 1 - EASY 3 POT (POTENTIOMETER) ARDUINO UNO EFFECTS MIDI CONTROLLER (SERIAL-USB)](http://www.instructables.com/id/Easy-3-Pot-Potentiometer-Arduino-Uno-Effects-Midi-/)
+  * [Arduino (Pro) micro as a USB-MIDI device - the MIDIUSB library](https://www.youtube.com/watch?v=32myesnWLuY)
+    * [part 2](https://www.youtube.com/watch?v=hzdVUuHKQAA)
+    * [part 3](https://www.youtube.com/watch?v=6cskac0Dzjo)
   * 
 
 * #### discussion
@@ -75,3 +78,5 @@ _work in progress_
   * ##### endless examples of arduino MIDI projects...
     * [_there is no such thing as HID MIDI (MIDI USB is not HID)_](https://sites.google.com/site/bharatbhushankonka/home/diy-midi-over-usb-using-arduino-uno)
     * [_Ableton Live MIDI Controller_](https://create.arduino.cc/projecthub/etiennedesportes/ableton-live-midi-controller-9182b3)
+    * [Arduino MIDI Controller Project](Arduino MIDI Controller Project) _great demo_
+    * 
