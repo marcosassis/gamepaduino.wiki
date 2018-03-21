@@ -27,7 +27,9 @@ _work in progress_
 ## MIDI + arduino
 
 * #### discussion
-  * + MIDI-OX
+  * w/ MIDI-OX
     * [??](http://forum.arduino.cc/index.php?topic=153919.0)
       * > Rugged Circuits MIDI shield has an option for a MIDI-enable
-    
+  * 
+  * endless arduino MIDI examples
+    * [_there is no such thing as HID MIDI (MIDI USB is not HID)_](https://sites.google.com/site/bharatbhushankonka/home/diy-midi-over-usb-using-arduino-uno)
