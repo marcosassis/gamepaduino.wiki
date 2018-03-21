@@ -57,6 +57,6 @@ _work in progress_
       * > Rugged Circuits MIDI shield has an option for a MIDI-enable
   * ##### reviews:
     * [5 Easy Ways to Make Your Own MIDI Controller on a Budget](https://ask.audio/articles/5-easy-ways-to-make-your-own-midi-controller-on-a-budget)
-  * endless examples of arduino MIDI projects...
+  * ##### endless examples of arduino MIDI projects...
     * [_there is no such thing as HID MIDI (MIDI USB is not HID)_](https://sites.google.com/site/bharatbhushankonka/home/diy-midi-over-usb-using-arduino-uno)
     * [_Ableton Live MIDI Controller_](https://create.arduino.cc/projecthub/etiennedesportes/ableton-live-midi-controller-9182b3)
