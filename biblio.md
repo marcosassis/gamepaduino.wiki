@@ -18,7 +18,7 @@ _work in progress_
 
 # MIDI
 
-## tools
+## tools (SW)
 
 * #### multiplatform
   * [hairless](http://projectgus.github.io/hairless-midiserial/)
@@ -57,13 +57,25 @@ _work in progress_
   * [_Best Virtual MIDI Cable?_](https://www.kvraudio.com/forum/viewtopic.php?t=382249)
   * [idem](http://forum.cakewalk.com/Looking-for-the-best-Virtual-Midi-Cable-for-Windows-10-64bit-m3620414.aspx)
   * [_pt-br, vídeo: instruções para instalar loopmidi e loopbe_](https://www.youtube.com/watch?v=jRJb5xqMU5A)
-  
+
+
+
+
 ## MIDI + arduino
+
+### MIDI
 
 * #### tutorials
   * [SEND AND RECEIVE MIDI WITH ARDUINO](http://www.instructables.com/id/Send-and-Receive-MIDI-with-Arduino/)
   * [How to Make a MIDI Controller with an Arduino](https://www.makeuseof.com/tag/make-midi-controller-arduino/)
   * [BUILDING A BASIC MIDI CONTROLLER PART 1 - EASY 3 POT (POTENTIOMETER) ARDUINO UNO EFFECTS MIDI CONTROLLER (SERIAL-USB)](http://www.instructables.com/id/Easy-3-Pot-Potentiometer-Arduino-Uno-Effects-Midi-/)
+  * [Arduino NANO Midi Controller](https://www.youtube.com/watch?v=ellhUszaMZs)
+    * > This project is for 5-Pin Midi only NOT USB Midi.
+
+
+### USB MIDI
+
+* #### tutorials
   * [Arduino (Pro) micro as a USB-MIDI device - the MIDIUSB library](https://www.youtube.com/watch?v=32myesnWLuY)
     * [part 2](https://www.youtube.com/watch?v=hzdVUuHKQAA)
     * [part 3](https://www.youtube.com/watch?v=6cskac0Dzjo)
