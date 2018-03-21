@@ -23,6 +23,21 @@ _work in progress_
 * #### multiplatform
   * [hairless](http://projectgus.github.io/hairless-midiserial/)
     * > 100% Free Software. For Mac OS X, Windows & Linux.
+    * https://github.com/projectgus/hairless-midiserial
+      * > * Improves FTDI latency on Linux & Windows. This means better MIDI latency when using FTDI-based devices like the Arduino Duemilanove.
+        > * Compatible with the Linux program [ttymidi](http://www.varal.org/ttymidi/), and their Ardumidi library (included in the download.)
+        > * NB: To convey **Windows** MIDI data from one bit of software to another, you’ll need a Virtual MIDI passthrough driver. We recommend [loopMIDI](http://www.tobias-erichsen.de/software/loopmidi.html), or there is alternatively the older MIDI Yoke (MIDI Yoke is not recomended for Vista or newer.)
+        >   * Windows Vista, 7 & 8 special notes: To use Hairless MIDI<->Serial Bridge’s automatic FTDI latency reduction feature, you may need to “Run As Administrator” when you launch the program.
+        > * **How do I use the Arduino MIDI Library?**
+        >   * The Arduino MIDI Library is a newer MIDI library than Ardumidi, and seems to be the way of the future. To use this library with Hairless Bridge, you can mostly follow their instructions exactly. The only difference is that you need to initialise the Serial port after the MIDI library, like this: 
+        * > ```
+            void setup() {
+              MIDI.begin();
+              Serial.begin(115200);
+            }
+            ```
+
+
 
 * #### windows
   * [up to win7] [MIDI-OX](http://www.midiox.com/)
