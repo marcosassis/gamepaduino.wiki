@@ -31,11 +31,11 @@ _work in progress_
         > * **How do I use the Arduino MIDI Library?**
         >   * The Arduino MIDI Library is a newer MIDI library than Ardumidi, and seems to be the way of the future. To use this library with Hairless Bridge, you can mostly follow their instructions exactly. The only difference is that you need to initialise the Serial port after the MIDI library, like this: 
         * > ```
-            void setup() {
-              MIDI.begin();
-              Serial.begin(115200);
-            }
-            ```
+          > void setup() {
+          >   MIDI.begin();
+          >   Serial.begin(115200);
+          > }
+          > ```
 
 
 
