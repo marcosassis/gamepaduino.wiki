@@ -40,6 +40,7 @@ _work in progress_
     
 * ##### discussion
   * [_Best Virtual MIDI Cable?_](https://www.kvraudio.com/forum/viewtopic.php?t=382249)
+  * [idem](http://forum.cakewalk.com/Looking-for-the-best-Virtual-Midi-Cable-for-Windows-10-64bit-m3620414.aspx)
   * [_pt-br, vídeo: instruções para instalar loopmidi e loopbe_](https://www.youtube.com/watch?v=jRJb5xqMU5A)
   
 ## MIDI + arduino
