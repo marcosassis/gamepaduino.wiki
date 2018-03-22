@@ -2,6 +2,20 @@ _work in progress_
 
 # references
 
+# C++
+
+**[pt-br]**
+
+algumas [recomendações](https://wiki.labmola.xyz/lib:bibloteca:recomendacoes) de membros do coletivo `mola` para um bom progresso no aprendizado de C++ =]
+
+nota:
+> a leitura em inglês vai ser fundamental para a pessoa estudante em nível intermediário: **infelizmente**. para desenvolver no aprendizado em tecnologia, é preciso acessar inúmeras fontes do mundo todo, quase sempre em inglês (por motivos imperialistas óbvios). e outras pessoas de outras línguas-mãe também precisam acessar e trocar esses mesmos conteúdos. _esse é o motivo pelo qual a língua principal desse repositório é a inglesa._ mas pretendo traduzir tudo assim que possível (assim como incorporar muitas das minhas pesquisas e experiências sobre o assunto em forma de tutoriais bilíngues aqui). se isso for o seu impedimento no momento, por favor me avise que eu dou prioridade para a tradução e adaptação dos tópicos de seu interesse. 
+> o contato no [chat telegram](https://t.me/joinchat/B4GWUEiFR6LvA_47JwIgQg) pode ser feito em inglês ou português (assim pessoas brasileiras aprendizes em tecnologia, tipicamente, terão acesso ao máximo de conteúdo).
+
+**[en]**
+
+_all [books](https://wiki.labmola.xyz/lib:bibloteca:recomendacoes) recommended via some `mola` collective members are available in english, enjoy_
+
 # N64
 
 ## analog stick
@@ -68,9 +82,10 @@ _work in progress_
 
 * #### tutorials
   * [Arduino (Pro) micro as a USB-MIDI device - the MIDIUSB library](https://www.youtube.com/watch?v=32myesnWLuY)
+      * _this method (just library) is much preferred than this [~~older~~](http://forum.arduino.cc/index.php?topic=209594.0) (~~custom arduino core~~)._
     * [part 2](https://www.youtube.com/watch?v=hzdVUuHKQAA)
-    * [part 3: Change the Name of your Arduino](https://www.youtube.com/watch?v=6cskac0Dzjo)
-      * ~~_this method (just library) is much preferred than this [older](http://forum.arduino.cc/index.php?topic=209594.0) (custom new arduino core)_~~
+    * ~~[part 3: Change the Name of your Arduino](https://www.youtube.com/watch?v=6cskac0Dzjo)~~
+      * _this is better discussed [here](#how-to-change-de-midi-usb-device-name)_
   * [Make a MIDI USB device with the name you want using Arduino and Arduino compatible boards](http://liveelectronics.musinou.net/MIDIdeviceName.php)
     * > If you want to make a MIDI USB device, I would advise you to use a Teensy as it is really well integrated. Teensy still today stay my first choice when I want to make a USB MIDI device. If you want to change your MIDI device name with a Teensy, you have an exemple sketch in the IDE and explanations [here](https://www.pjrc.com/teensy/td_midi.html).
     * > Note that this library is only working with atmega32u4 based boards and ARM boards, so, that would mean... [lists all boards]
@@ -97,3 +112,27 @@ _work in progress_
     * [_Ableton Live MIDI Controller_](https://create.arduino.cc/projecthub/etiennedesportes/ableton-live-midi-controller-9182b3)
     * [_Building a DIY Launchpad at Home_](https://www.youtube.com/watch?v=CLRH6NCQN74)
     * [An easy-to-build Arduino MIDI-arpeggiator](https://www.reddit.com/r/synthesizers/comments/7o489h/an_easytobuild_arduino_midiarpeggiator/)
+
+
+
+
+
+
+
+
+
+
+
+
+# USB
+
+## USB + arduino
+
+* #### [What are VIDs and PIDs?](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide#faq-vid)
+  * [How to obtain an USB VID/PID for your project](https://www.voti.nl/docs/usb-pid.html)
+    * [discussion](https://forum.sparkfun.com/viewtopic.php?t=931)
+
+* #### [How to change de MIDI-USB device name](https://github.com/arduino-libraries/MIDIUSB/issues/37)
+  * [Make a MIDI USB device with the name you want using Arduino and Arduino compatible boards](http://liveelectronics.musinou.net/MIDIdeviceName.php)
+    * more [discussion](https://github.com/rkistner/arcore/issues/26#issuecomment-359121650)
+      * `TODO: write mine, general hardware/folder copy-paste process + manual install sparkfun USB COM driver tutorial`
