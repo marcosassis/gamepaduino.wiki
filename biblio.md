@@ -9,7 +9,7 @@ _work in progress_
 algumas [recomendações](https://wiki.labmola.xyz/lib:bibloteca:recomendacoes) de membros do coletivo `mola` para um bom progresso no aprendizado de C++ =]
 
 nota:
-> a leitura em inglês vai ser fundamental para a pessoa estudante em nível intermediário: **infelizmente**. para desenvolver no aprendizado em tecnologia, é preciso acessar inúmeras fontes do mundo todo, quase sempre em inglês (por motivos imperialistas óbvios). e outras pessoas de outras línguas-mãe também precisam acessar e trocar esses mesmos conteúdos. _esse é o motivo pelo qual a língua principal desse repositório é a inglesa._ mas pretendo traduzir tudo assim que possível. se isso for o seu impedimento no momento, por favor me avise que eu dou prioridade para a tradução e adaptação dos tópicos de seu interesse. 
+> a leitura em inglês vai ser fundamental para a pessoa estudante em nível intermediário: **infelizmente**. para desenvolver no aprendizado em tecnologia, é preciso acessar inúmeras fontes do mundo todo, quase sempre em inglês (por motivos imperialistas óbvios). e outras pessoas de outras línguas-mãe também precisam acessar e trocar esses mesmos conteúdos. _esse é o motivo pelo qual a língua principal desse repositório é a inglesa._ mas pretendo traduzir tudo assim que possível (assim como incorporar muitas das minhas pesquisas e experiências sobre o assunto em forma de tutoriais bilíngues aqui). se isso for o seu impedimento no momento, por favor me avise que eu dou prioridade para a tradução e adaptação dos tópicos de seu interesse. 
 
 **[en]**
 
