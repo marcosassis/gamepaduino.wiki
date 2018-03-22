@@ -69,8 +69,11 @@ _work in progress_
 * #### tutorials
   * [Arduino (Pro) micro as a USB-MIDI device - the MIDIUSB library](https://www.youtube.com/watch?v=32myesnWLuY)
     * [part 2](https://www.youtube.com/watch?v=hzdVUuHKQAA)
-    * [part 3](https://www.youtube.com/watch?v=6cskac0Dzjo)
-  * 
+    * [part 3: Change the Name of your Arduino](https://www.youtube.com/watch?v=6cskac0Dzjo)
+  * [Make a MIDI USB device with the name you want using Arduino and Arduino compatible boards](http://liveelectronics.musinou.net/MIDIdeviceName.php)
+    * > If you want to make a MIDI USB device, I would advise you to use a Teensy as it is really well integrated. Teensy still today stay my first choice when I want to make a USB MIDI device. If you want to change your MIDI device name with a Teensy, you have an exemple sketch in the IDE and explanations [here](https://www.pjrc.com/teensy/td_midi.html).
+    * > Note that this library is only working with atmega32u4 based boards and ARM boards, so, that would mean... [lists all boards]
+    * [discussion](https://github.com/rkistner/arcore/issues/26) [and](https://github.com/arduino-libraries/MIDIUSB/issues/37) [and](https://github.com/rkistner/arcore/issues/26#issuecomment-359121650) [and](http://forum.arduino.cc/index.php?topic=209594.0)
 
   
 ### MIDI
@@ -81,7 +84,7 @@ _work in progress_
   * [BUILDING A BASIC MIDI CONTROLLER PART 1 - EASY 3 POT (POTENTIOMETER) ARDUINO UNO EFFECTS MIDI CONTROLLER (SERIAL-USB)](http://www.instructables.com/id/Easy-3-Pot-Potentiometer-Arduino-Uno-Effects-Midi-/)
   * [Arduino NANO Midi Controller](https://www.youtube.com/watch?v=ellhUszaMZs)
     * > This project is for 5-Pin Midi only NOT USB Midi.
-  * [Arduino MIDI Controller Project](Arduino MIDI Controller Project) _great demo_
+  * [Arduino MIDI Controller Project](https://www.youtube.com/watch?v=a8KR-HbPSuo) _great demo_
 
 
 #### discussion
@@ -94,3 +97,4 @@ _work in progress_
     * [_there is no such thing as HID MIDI (MIDI USB is not HID)_](https://sites.google.com/site/bharatbhushankonka/home/diy-midi-over-usb-using-arduino-uno)
     * [_Ableton Live MIDI Controller_](https://create.arduino.cc/projecthub/etiennedesportes/ableton-live-midi-controller-9182b3)
     * [_Building a DIY Launchpad at Home_](https://www.youtube.com/watch?v=CLRH6NCQN74)
+    * [An easy-to-build Arduino MIDI-arpeggiator](https://www.reddit.com/r/synthesizers/comments/7o489h/an_easytobuild_arduino_midiarpeggiator/)
