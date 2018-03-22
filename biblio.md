@@ -143,3 +143,30 @@ _all [books](https://wiki.labmola.xyz/lib:bibloteca:recomendacoes) recommended v
       * more [discussion](https://github.com/rkistner/arcore/issues/26#issuecomment-359121650), [and](http://forum.arduino.cc/index.php?topic=209594.0)
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# videogame culture
+
+## speedrun
+
+### TAS vs ""legit"" issues
+
+* #### World Record Progression: Sonic 2
+  * https://youtu.be/MvY8GEOCRdY?t=13m49s
+  * [discussion](https://www.reddit.com/r/speedrun/comments/6uwt2k/world_record_progression_sonic_2/)
+  * and [original](http://www.soniccenter.org/forum/index.php?topic=5838.0), with nice discussion about genesis emulators, pity that they are willing for more closed source products (??) an for banning people after inventing new rule a posteriori, awful
