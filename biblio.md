@@ -121,4 +121,4 @@ _work in progress_
 * #### [How to change de MIDI-USB device name](https://github.com/arduino-libraries/MIDIUSB/issues/37)
   * [Make a MIDI USB device with the name you want using Arduino and Arduino compatible boards](http://liveelectronics.musinou.net/MIDIdeviceName.php)
     * more [discussion](https://github.com/rkistner/arcore/issues/26#issuecomment-359121650)
-
+      * `TODO: write mine, general hardware/folder copy-paste process + manual install sparkfun USB COM driver tutorial`
