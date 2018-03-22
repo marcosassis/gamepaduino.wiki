@@ -129,15 +129,17 @@ _all [books](https://wiki.labmola.xyz/lib:bibloteca:recomendacoes) recommended v
   * [How to obtain an USB VID/PID for your project](https://www.voti.nl/docs/usb-pid.html)
     * [discussion](https://forum.sparkfun.com/viewtopic.php?t=931)
 
-* #### [How to change de MIDI-USB device name](https://github.com/arduino-libraries/MIDIUSB/issues/37)
-  * [Make a MIDI USB device with the name you want using Arduino and Arduino compatible boards](http://liveelectronics.musinou.net/MIDIdeviceName.php)
-    * > If you want to make a MIDI USB device, I would advise you to use a Teensy as it is really well integrated. Teensy still today stay my first choice when I want to make a USB MIDI device. If you want to change your MIDI device name with a Teensy, you have an exemple sketch in the IDE and explanations [here](https://www.pjrc.com/teensy/td_midi.html).
-    * > Note that this library is only working with atmega32u4 based boards and ARM boards, so, that would mean... [lists all boards]
-    * more [discussion](https://github.com/rkistner/arcore/issues/26#issuecomment-359121650) [and](http://forum.arduino.cc/index.php?topic=209594.0)
-      * to change names it's almost the same [thing](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide#faq-change-pid)
-        * mine, e.g., is in directory `C:\Users\marcos\AppData\Local\Arduino15\packages\SparkFun\hardware\avr\1.1.9`
-        * it's best if you copy entire folder and change all settings (be aware that if you change board's PID you have to reinstall the same sparkfun driver for your "new" hardware = and you cannot sell this shit)
-        * soon a customization will be available on this repo, plus printscreen-tutorial
-      * `TODO: write mine, general hardware/folder copy-paste process + manual install sparkfun USB COM driver tutorial`
+* #### How to change de MIDI-USB device name
+  * to change names it's almost the same [thing](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide#faq-change-pid)
+    * mine, e.g., is in directory `C:\Users\marcos\AppData\Local\Arduino15\packages\SparkFun\hardware\avr\1.1.9\boards.txt`
+    * it's best if you copy entire folder to your `documents\arduino\' (or something) and change all settings (be aware that if you change board's PID you have to reinstall the same sparkfun driver for your "new" hardware = and you cannot sell this shit)
+      * mine became: `C:\Users\marcos\Documents\Arduino\hardware\gamepaduino\avr\boards.txt`
+    * soon a customization will be available on this repo, plus printscreen-tutorial
+    * `TODO: write mine, general hardware/folder copy-paste process + manual install sparkfun USB COM driver tutorial`
+  * see [discussion](https://github.com/arduino-libraries/MIDIUSB/issues/37)
+    * [Make a MIDI USB device with the name you want using Arduino and Arduino compatible boards](http://liveelectronics.musinou.net/MIDIdeviceName.php)
+      * > If you want to make a MIDI USB device, I would advise you to use a Teensy as it is really well integrated. Teensy still today stay my first choice when I want to make a USB MIDI device. If you want to change your MIDI device name with a Teensy, you have an exemple sketch in the IDE and explanations [here](https://www.pjrc.com/teensy/td_midi.html).
+      * > Note that this library is only working with atmega32u4 based boards and ARM boards, so, that would mean... [lists all boards]
+      * more [discussion](https://github.com/rkistner/arcore/issues/26#issuecomment-359121650, [and](http://forum.arduino.cc/index.php?topic=209594.0)
 
 
