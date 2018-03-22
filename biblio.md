@@ -164,6 +164,14 @@ _all [books](https://wiki.labmola.xyz/lib:bibloteca:recomendacoes) recommended v
 
 ## speedrun
 
+### tools
+
+???
+
+hardware?
+
+software? ([e.g.](http://www.softpedia.com/get/Desktop-Enhancements/Other-Desktop-Enhancements/Mouse-Recorder-Premium.shtml))
+
 ### TAS vs ""legit"" issues
 
 * #### World Record Progression: Sonic 2
