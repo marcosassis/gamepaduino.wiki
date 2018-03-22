@@ -115,3 +115,4 @@ _work in progress_
 
 * [What are VIDs and PIDs?](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide#faq-vid)
   * [How to obtain an USB VID/PID for your project](https://www.voti.nl/docs/usb-pid.html)
+    * [discussion](https://forum.sparkfun.com/viewtopic.php?t=931)
