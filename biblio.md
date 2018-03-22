@@ -97,3 +97,21 @@ _work in progress_
     * [_Ableton Live MIDI Controller_](https://create.arduino.cc/projecthub/etiennedesportes/ableton-live-midi-controller-9182b3)
     * [_Building a DIY Launchpad at Home_](https://www.youtube.com/watch?v=CLRH6NCQN74)
     * [An easy-to-build Arduino MIDI-arpeggiator](https://www.reddit.com/r/synthesizers/comments/7o489h/an_easytobuild_arduino_midiarpeggiator/)
+
+
+
+
+
+
+
+
+
+
+
+
+# USB
+
+## USB + arduino
+
+* [What are VIDs and PIDs?](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide#faq-vid)
+  * [How to obtain an USB VID/PID for your project](https://www.voti.nl/docs/usb-pid.html)
