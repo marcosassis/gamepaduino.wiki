@@ -140,6 +140,6 @@ _all [books](https://wiki.labmola.xyz/lib:bibloteca:recomendacoes) recommended v
     * [Make a MIDI USB device with the name you want using Arduino and Arduino compatible boards](http://liveelectronics.musinou.net/MIDIdeviceName.php)
       * > If you want to make a MIDI USB device, I would advise you to use a Teensy as it is really well integrated. Teensy still today stay my first choice when I want to make a USB MIDI device. If you want to change your MIDI device name with a Teensy, you have an exemple sketch in the IDE and explanations [here](https://www.pjrc.com/teensy/td_midi.html).
       * > Note that this library is only working with atmega32u4 based boards and ARM boards, so, that would mean... [lists all boards]
-      * more [discussion](https://github.com/rkistner/arcore/issues/26#issuecomment-359121650, [and](http://forum.arduino.cc/index.php?topic=209594.0)
+      * more [discussion](https://github.com/rkistner/arcore/issues/26#issuecomment-359121650), [and](http://forum.arduino.cc/index.php?topic=209594.0)
 
 
