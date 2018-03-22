@@ -139,5 +139,5 @@ _all [books](https://wiki.labmola.xyz/lib:bibloteca:recomendacoes) recommended v
       * to change names it's almost the same [thing](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide#faq-change-pid)
         * mine, e.g., is in directory `C:\Users\marcos\AppData\Local\Arduino15\packages\SparkFun\hardware\avr\1.1.9`
         * it's best if you copy entire folder and change all settings (be aware that if you change board's PID you have to reinstall the same sparkfun driver for your "new" hardware = and you cannot sell this shit)
-        * soon a customization will be available on this repo, plus prinscreen-totorial
+        * soon a customization will be available on this repo, plus printscreen-tutorial
       * `TODO: write mine, general hardware/folder copy-paste process + manual install sparkfun USB COM driver tutorial`
