@@ -132,6 +132,7 @@ _all [books](https://wiki.labmola.xyz/lib:bibloteca:recomendacoes) recommended v
 * #### How to change de MIDI-USB device name
   * to change names it's almost the same [thing](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide#faq-change-pid)
     * mine, e.g., is in directory `C:\Users\marcos\AppData\Local\Arduino15\packages\SparkFun\hardware\avr\1.1.9\boards.txt`
+    * see how it looks [here](https://github.com/sparkfun/Arduino_Boards/blob/master/sparkfun/avr/boards.txt)
     * it's best if you copy entire folder to your `documents\arduino\' (or something) and change all settings (be aware that if you change board's PID you have to reinstall the same sparkfun driver for your "new" hardware = and you cannot sell this shit)
       * mine became: `C:\Users\marcos\Documents\Arduino\hardware\gamepaduino\avr\boards.txt`
     * soon a customization will be available on this repo, plus printscreen-tutorial
@@ -141,6 +142,8 @@ _all [books](https://wiki.labmola.xyz/lib:bibloteca:recomendacoes) recommended v
       * > If you want to make a MIDI USB device, I would advise you to use a Teensy as it is really well integrated. Teensy still today stay my first choice when I want to make a USB MIDI device. If you want to change your MIDI device name with a Teensy, you have an exemple sketch in the IDE and explanations [here](https://www.pjrc.com/teensy/td_midi.html).
       * > Note that this library is only working with atmega32u4 based boards and ARM boards, so, that would mean... [lists all boards]
       * more [discussion](https://github.com/rkistner/arcore/issues/26#issuecomment-359121650), [and](http://forum.arduino.cc/index.php?topic=209594.0)
+      * [adv] [Arduino IDE 1.5 3rd party Hardware specification](https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5-3rd-party-Hardware-specification)
+        * [adv] [Arduino Hardware Cores migration guide from 1.0 to 1.6](https://github.com/arduino/Arduino/wiki/Arduino-Hardware-Cores-migration-guide-from-1.0-to-1.6)
 
 
 
