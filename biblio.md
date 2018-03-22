@@ -136,6 +136,7 @@ _all [books](https://wiki.labmola.xyz/lib:bibloteca:recomendacoes) recommended v
     * it's best if you copy entire folder to your `documents\arduino\' (or something) and change all settings (be aware that if you change board's PID you have to reinstall the same sparkfun driver for your "new" hardware = and you cannot sell this shit)
       * mine became: `C:\Users\marcos\Documents\Arduino\hardware\gamepaduino\avr\boards.txt`
     * soon a customization will be available on this repo, plus printscreen-tutorial
+    * [this] response is **very** helpful to understand the (manual) driver installation process on windows for sparkfun boards
     * `TODO: write mine, general hardware/folder copy-paste process + manual install sparkfun USB COM driver tutorial`
   * see [discussion](https://github.com/arduino-libraries/MIDIUSB/issues/37)
     * [Make a MIDI USB device with the name you want using Arduino and Arduino compatible boards](http://liveelectronics.musinou.net/MIDIdeviceName.php)
