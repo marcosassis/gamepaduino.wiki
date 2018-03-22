@@ -22,4 +22,4 @@ download and install (unzip or clone into arduino libraries folder):
 
 these are the main, but see other wiki stuff on pages menu (on the right-up)
 
-_please tell me if you have doubts about anything here_
+_please [tell me](https://t.me/joinchat/B4GWUEiFR6LvA_47JwIgQg) if you have doubts about anything here_
