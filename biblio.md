@@ -113,6 +113,11 @@ _work in progress_
 
 ## USB + arduino
 
-* [What are VIDs and PIDs?](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide#faq-vid)
+* #### [What are VIDs and PIDs?](https://learn.sparkfun.com/tutorials/pro-micro--fio-v3-hookup-guide#faq-vid)
   * [How to obtain an USB VID/PID for your project](https://www.voti.nl/docs/usb-pid.html)
     * [discussion](https://forum.sparkfun.com/viewtopic.php?t=931)
+
+* #### [How to change de MIDI-USB device name](https://github.com/arduino-libraries/MIDIUSB/issues/37)
+  * [Make a MIDI USB device with the name you want using Arduino and Arduino compatible boards](http://liveelectronics.musinou.net/MIDIdeviceName.php)
+    * more [discussion](https://github.com/rkistner/arcore/issues/26#issuecomment-359121650)
+
