@@ -2,6 +2,15 @@ _work in progress_
 
 # references
 
+# C++
+
+**[pt-br]** algumas [recomendações](https://wiki.labmola.xyz/lib:bibloteca:recomendacoes) de membros do coletivo `mola` para um bom progresso no aprendizado de C++ =]
+
+nota:
+> a leitura em inglês vai ser fundamental para a pessoa estudante em nível intermediário: **infelizmente**. para desenvolver é preciso acessar inúmeras fontes do mundo todo, tudo em inglês. e outras pessoas de outras línguas-mãe também precisam acessar e trocar esses mesmos conteúdos. _esse é o motivo pelo qual a língua principal desse repositório é a inglesa._ mas pretendo traduzir tudo assim que possível. se isso for o seu impedimento no momento, por favor me avise que eu dou prioridade para a tradução e adaptação dos tópicos de seu interesse 
+
+**[en]** _all [books](https://wiki.labmola.xyz/lib:bibloteca:recomendacoes) recommended via some `mola` collective members are available in english, please enjoy
+
 # N64
 
 ## analog stick
