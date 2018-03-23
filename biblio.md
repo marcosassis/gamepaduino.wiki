@@ -173,6 +173,7 @@ _all [books](https://wiki.labmola.xyz/lib:bibloteca:recomendacoes) recommended v
 * http://www.speedrunslive.com/tools/
   * [discussion](https://community.eurogamer.net/thread/302096), [and](https://www.reddit.com/r/speedrun/comments/1ksith/new_to_speedruns_how_do_i_use_a_speed_run_timer/)
     * [speedrun timing accuracy?](https://www.reddit.com/r/speedrun/comments/50ccy0/question_about_splits_and_timers/)
+    * [about timing issues and random number generator (RNG) manipulation (then more about timing)](https://youtu.be/u0aRVjtjmB4?t=24m7s)
 
 hardware?
 
