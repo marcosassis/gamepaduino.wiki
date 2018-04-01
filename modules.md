@@ -205,7 +205,7 @@ todo: include multiplayer photos
 
 this is **optional**, you don't have to include `gamepad_joystick_adapter.h`(that includes `Joystick.h`) nor download ArduinoJoystickLibrary if you don't want to go USB.
 
-each different gamepad model should have its concrete adaptor, so user can just plug their gamepad to their board and ready-to-play retro games on computer. see [[N64|N64#use-as-a-joystickgamepad-usb-hid-device-class]] and [[SNES|SNES#use-as-a-joystickgamepad-usb-hid-device-class]] examples (more to come / please contribute).
+each different gamepad model should have its concrete adaptor, so user can just plug their gamepad to their board and are ready-to-play retro games on computer. see [[N64|N64#use-as-a-joystickgamepad-usb-hid-device-class]] and [[SNES|SNES#use-as-a-joystickgamepad-usb-hid-device-class]] examples (more to come / please contribute).
 
 `gamepad_joystick` template class is an _adaptor project pattern_ class created to allow use `gamepad` library's structured interface in conjunct with functionality provided by: 
 
