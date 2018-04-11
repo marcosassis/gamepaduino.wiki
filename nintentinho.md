@@ -1,4 +1,4 @@
-> _esta página está em [pt-br] porque é o que faz sentido_
+> _esta página está em [pt-br] porque é o que faz sentido_ =]
 
 # nitendinho
 
