@@ -1,3 +1,5 @@
+[pt-br]
+
 # comentário sobre a retrocompatibilidade nos controles da nintendo
 
 sabia que os protocolos dos controles da nintendo, pelo menos dessa linha principal clássica, são super retrocompatíveis? (pelo menos até onde tenho conhecimento)
