@@ -6,5 +6,5 @@ nesta página vou coletar aos poucos referências e conhecimentos, ao longo que 
 
 ## famiclones
 
-(https://www.youtube.com/watch?v=1z_S_z0Rr10)[https://www.youtube.com/watch?v=1z_S_z0Rr10]
+[https://www.youtube.com/watch?v=1z_S_z0Rr10](https://www.youtube.com/watch?v=1z_S_z0Rr10)
 
