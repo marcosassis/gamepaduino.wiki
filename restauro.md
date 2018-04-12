@@ -18,7 +18,7 @@
 * GambiaHero
   * [Conserto do Controle Dynavision - Colocando Conector Novo](https://youtu.be/rGlrMLGWUBY)
   * [Conserto da Pistola Do Dynavision - Colocando Cabo Novo](https://www.youtube.com/watch?v=oPlukkx-cy0)
-    * ![pinout_pistola_dynavision.png](/images/restauro/pinout_pistola_dynavision.png)
+    * [[pinout pistola dynavision | dynavision#pistola]]
     * o gatilho é um componente [comum](https://youtu.be/oPlukkx-cy0?t=57s) por aqui
 
 
