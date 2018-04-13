@@ -1,10 +1,14 @@
 [pt-br]
 
-# manutenção, reparo e restauração de videogames
+# manutenção, reparo, modificações e restauração de videogames
 
 
 * [Dicas Para consertar video Game Antigo](https://www.youtube.com/watch?v=fW1_gI0B9kA)
 
+
+## manetes
+
+* [que usam conector DB9](https://www.youtube.com/watch?v=oriCRmc0F_I)
 
 
 # nintendinho
@@ -57,3 +61,14 @@
       
     * TODO: entender (genericamente) como faz a conversão RF->composto e composto->RF 
       * ([não é isso](http://www.instructables.com/id/How-to-make-an-RF-adapter/), mas (isso)[https://www.youtube.com/watch?v=yV1iOjYcfvE] e (isso)[https://www.youtube.com/watch?v=ZqStrd7yub4])
+      
+      
+
+## mega drive
+
+* [Instalando saída RCA no Mega Drive 3](https://www.youtube.com/watch?v=o1hpunDG5s4)
+
+
+
+
+
