@@ -28,7 +28,7 @@ data clock           |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_|
             _______ ___ ___ ___ ___ ___ ___ ___ ___ ___ ___ ___ ___ ___ ___ ___ ___ ___
 serial data        |_B_|_Y_|___|___|___|___|___|___|_A_|_X_|_L_|_R_|_?_|_?_|_?_|_?_|
                      0   1   2   3   4   5   6   7   8   9   10  11  12  13  14  15
-button name/id              /   /    |   |    \   \
+button name/id              /   /    |    \   \   \
                         select start up down left right 
 ```
 serial data is 0V when button is pressed
