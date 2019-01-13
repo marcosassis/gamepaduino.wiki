@@ -49,7 +49,7 @@ serial data ___|   |___|   |___|
 
 ## biblio
 
-Super Nintendo Entertainment System: pinouts & protocol [1996](https://gamefaqs.gamespot.com/snes/916396-super-nintendo/faqs/5395) [gamefaqs](https://gamefaqs.gamespot.com/snes/916396-super-nintendo/faqs) [2008](https://www.repairfaq.org/REPAIR/F_SNES.html) [2](https://www.repairfaq.org/REPAIR/F_SNES.html)
+[Super Nintendo Entertainment System: pinouts & protocol](https://gamefaqs.gamespot.com/snes/916396-super-nintendo/faqs/5395) 1996 [gamefaqs](https://gamefaqs.gamespot.com/snes/916396-super-nintendo/faqs) [mouse](https://www.repairfaq.org/REPAIR/F_SNES.html#SNES_007) 2008 [etc](https://www.repairfaq.org/REPAIR/F_SNES.html)
 
 [Hardware Report - Thomas D](http://homepages.inf.ed.ac.uk/group/sli_archive/slip0809_c/s0569996/index.html) 2008
 
