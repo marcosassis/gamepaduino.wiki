@@ -1,4 +1,4 @@
-# SNES Super Nintendo (Super Famicom) controller communication protocol and pinout
+# SNES / Super Nintendo / Super Famicom _controller_ communication protocol and pinout
 
 ## gamepad
 
