@@ -24,27 +24,12 @@ data latch  ___|   |____________________________________________________________
             _________   _   _   _   _   _   _   _   _   _   _   _   _   _   _   _   ___
 data clock           |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| 
                 ___                                                                 ___
-serial data ___|   | B | Y |sel|sta|up |do |le |ri | A | X | L | R | ? | ? | ? | ? |
-                  
+serial data ___|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+                     B   Y  se  st  up  do  le  ri   A   X   L   R   ?   ?   ?   ?                   
+button id            0   1   2   3   4   5   6   7   8   9   10  11  12  13  14  15 
 ```
-| button<br>name | clock cycle<br>button id |
-|:-:|:-:|
-| B | 0 |
-| Y | 1 |
-| select | 2 |
-| start | 3 |
-| up | 4 |
-| down | 5 |
-| left | 6 |
-| right | 7 |
-| A | 8 |
-| X | 9 |
-| L | 10 |
-| R | 11 |
-| ? | 12 |
-| ? | 13 |
-| ? | 14 |
-| ? | 15 |
+
+
 
 
 #### example
