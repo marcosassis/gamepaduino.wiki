@@ -8,15 +8,15 @@
 | o o o o | o o o )  looking into the controller cable
   1 2 3 4   5 6 7
 +5V C L D   x x GND
+    ↑ ↑ ↓
 ```
-
-1. **+5V**
-2. **data clock:** data driven by by console, clocks controller's shift registers
-3. **data latch:** console drives when ready to read controller, latches shift registers
-4. **serial data:** on each clock pulse (and after latch pulse) controller sends next button state
+1. +5V
+2. data clock: data driven by by console, clocks controller's shift registers
+3. data latch: console drives when ready to read controller, latches shift registers
+4. serial data: on each clock pulse (and after latch pulse) controller sends next button state
 5. unused
 6. unused
-7. **ground**
+7. ground
 
 
 ### communication protocol
