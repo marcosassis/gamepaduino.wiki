@@ -16,3 +16,9 @@ intro
 > 5. unused
 > 6. unused
 > 7. ground
+
+
+
+## biblio
+
+[Super Nintendo Entertainment System: pinouts & protocol](https://gamefaqs.gamespot.com/snes/916396-super-nintendo/faqs/5395) 1996 [gamefaqs](https://gamefaqs.gamespot.com/snes/916396-super-nintendo/faqs)
