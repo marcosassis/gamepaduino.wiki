@@ -1,6 +1,6 @@
-# SNES / Super Nintendo / Super Famicom _controller_ communication protocol and pinout
+# `SNES Super Nintendo Super Famicom `_`controllers`_`communication protocol and pinout`
 
-## gamepad
+## `The SNES gamepad!`
 
 ### physical interface - connector pins
 ```
@@ -45,6 +45,11 @@ serial data ___|   |___|   |___|
                   
 ```
 
+## `The SNES mouse!`
+
+### physical interface - connector pins
+
+### communication protocol
 
 
 ## biblio
