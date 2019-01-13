@@ -4,7 +4,7 @@
 
 ### physical interface - connector pins
 ```
- ________________
+ _________________
 | o o o o | o o o )  looking into the controller cable
   1 2 3 4   5 6 7
 +5V C L D   x x GND
