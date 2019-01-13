@@ -52,3 +52,14 @@ serial data ___|   |___|   |___|
 [Super Nintendo Entertainment System: pinouts & protocol](https://gamefaqs.gamespot.com/snes/916396-super-nintendo/faqs/5395) 1996 [gamefaqs](https://gamefaqs.gamespot.com/snes/916396-super-nintendo/faqs)
 
 [Hardware Report - Thomas D](http://homepages.inf.ed.ac.uk/group/sli_archive/slip0809_c/s0569996/index.html) 2008
+
+https://tresi.github.io/nes/
+
+https://gamesx.com/wiki/doku.php?id=controls:nes_snes_controller
+
+https://learn.adafruit.com/usb-snes-gamepad/disassemble-the-snes-controller
+
+https://dragaosemchama.com/2015/11/snes-controller-to-pc-adapter-with-arduino-micro/
+
+http://uzebox.org/files/NES-controller-Hydra-Ch6All-v1.0.pdf
+
