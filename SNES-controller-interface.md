@@ -27,8 +27,8 @@ data clock           |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_|
 serial data ___|   | B | Y |sel|sta|up |do |le |ri | A | X | L | R | ? | ? | ? | ? |
                   
 ```
-| button | clock cycle |
-|---|----|
+| button<br>name | clock cycle<br>button id |
+|:-:|:-:|
 | B | 0 |
 | Y | 1 |
 | select | 2 |
@@ -45,6 +45,7 @@ serial data ___|   | B | Y |sel|sta|up |do |le |ri | A | X | L | R | ? | ? | ? |
 | ? | 13 |
 | ? | 14 |
 | ? | 15 |
+
 
 #### example
 
