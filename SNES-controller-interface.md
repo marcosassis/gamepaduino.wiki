@@ -1,4 +1,4 @@
-# `SNES Super Nintendo Super Famicom `_`controllers`_`communication protocol and pinout`
+# `SNES | Super Nintendo | Super Famicom `_`controllers`_`communication protocol and pinout`
 
 ## `The SNES gamepad!`
 
@@ -21,7 +21,8 @@
 
 ### communication protocol
 ```
-                ___    |<->| 12us   
+             ->|   |<- 12us
+                ___          ->| |<- 6us
 data latch  ___|   |___________________________________________________________________
             _________   _   _   _   _   _   _   _   _   _   _   _   _   _   _   _   ___
 data clock           |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| |_| 
